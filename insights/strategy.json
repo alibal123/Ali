@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T15:42+00:00",
- "followers": 26952,
+ "generated_at": "2026-12-01T22:49+00:00",
+ "followers": 26933,
  "scoring": "beğeni + 3×yorum; 48 saatten genç gönderiler hariç",
  "formats": {
   "BELGESEL": {
@@ -104,7 +104,7 @@
   "REELS": {
    "n": 125,
    "median": 81,
-   "mean": 1535
+   "mean": 1534
   }
  },
  "posts": [
@@ -115,7 +115,7 @@
    "likes": 932,
    "comments": 84,
    "score": 1184,
-   "age_h": 1438,
+   "age_h": 1469,
    "mature": true
   },
   {
@@ -125,7 +125,7 @@
    "likes": 22,
    "comments": 2,
    "score": 28,
-   "age_h": 1414,
+   "age_h": 1445,
    "mature": true
   },
   {
@@ -135,7 +135,7 @@
    "likes": 10,
    "comments": 0,
    "score": 10,
-   "age_h": 1390,
+   "age_h": 1421,
    "mature": true
   },
   {
@@ -145,7 +145,7 @@
    "likes": 23,
    "comments": 7,
    "score": 44,
-   "age_h": 1366,
+   "age_h": 1397,
    "mature": true
   },
   {
@@ -155,7 +155,7 @@
    "likes": 51,
    "comments": 2,
    "score": 57,
-   "age_h": 1342,
+   "age_h": 1373,
    "mature": true
   },
   {
@@ -165,7 +165,7 @@
    "likes": 108,
    "comments": 29,
    "score": 195,
-   "age_h": 1319,
+   "age_h": 1350,
    "mature": true
   },
   {
@@ -175,7 +175,7 @@
    "likes": 21,
    "comments": 0,
    "score": 21,
-   "age_h": 1294,
+   "age_h": 1325,
    "mature": true
   },
   {
@@ -185,7 +185,7 @@
    "likes": 12,
    "comments": 2,
    "score": 18,
-   "age_h": 1276,
+   "age_h": 1307,
    "mature": true
   },
   {
@@ -195,7 +195,7 @@
    "likes": 23,
    "comments": 0,
    "score": 23,
-   "age_h": 1270,
+   "age_h": 1301,
    "mature": true
   },
   {
@@ -205,7 +205,7 @@
    "likes": 12,
    "comments": 1,
    "score": 15,
-   "age_h": 1252,
+   "age_h": 1283,
    "mature": true
   },
   {
@@ -215,7 +215,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 1246,
+   "age_h": 1277,
    "mature": true
   },
   {
@@ -225,7 +225,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 1228,
+   "age_h": 1259,
    "mature": true
   },
   {
@@ -235,7 +235,7 @@
    "likes": 8,
    "comments": 4,
    "score": 20,
-   "age_h": 1222,
+   "age_h": 1253,
    "mature": true
   },
   {
@@ -245,17 +245,17 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 1204,
+   "age_h": 1235,
    "mature": true
   },
   {
    "id": "2026-10-11_liste_kara-komedi",
    "format": "LİSTE",
    "slot": "20:00",
-   "likes": 89,
+   "likes": 88,
    "comments": 12,
-   "score": 125,
-   "age_h": 1198,
+   "score": 124,
+   "age_h": 1229,
    "mature": true
   },
   {
@@ -265,7 +265,7 @@
    "likes": 9,
    "comments": 4,
    "score": 21,
-   "age_h": 1180,
+   "age_h": 1211,
    "mature": true
   },
   {
@@ -275,7 +275,7 @@
    "likes": 15,
    "comments": 0,
    "score": 15,
-   "age_h": 1174,
+   "age_h": 1205,
    "mature": true
   },
   {
@@ -285,7 +285,7 @@
    "likes": 11,
    "comments": 0,
    "score": 11,
-   "age_h": 1156,
+   "age_h": 1187,
    "mature": true
   },
   {
@@ -295,7 +295,7 @@
    "likes": 19,
    "comments": 0,
    "score": 19,
-   "age_h": 1150,
+   "age_h": 1181,
    "mature": true
   },
   {
@@ -305,7 +305,7 @@
    "likes": 2,
    "comments": 0,
    "score": 2,
-   "age_h": 1132,
+   "age_h": 1163,
    "mature": true
   },
   {
@@ -315,7 +315,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 1126,
+   "age_h": 1157,
    "mature": true
   },
   {
@@ -325,7 +325,7 @@
    "likes": 4,
    "comments": 0,
    "score": 4,
-   "age_h": 1106,
+   "age_h": 1137,
    "mature": true
   },
   {
@@ -335,7 +335,7 @@
    "likes": 6,
    "comments": 0,
    "score": 6,
-   "age_h": 1102,
+   "age_h": 1133,
    "mature": true
   },
   {
@@ -345,7 +345,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 1084,
+   "age_h": 1115,
    "mature": true
   },
   {
@@ -355,7 +355,7 @@
    "likes": 7,
    "comments": 0,
    "score": 7,
-   "age_h": 1078,
+   "age_h": 1109,
    "mature": true
   },
   {
@@ -365,7 +365,7 @@
    "likes": 18,
    "comments": 0,
    "score": 18,
-   "age_h": 1054,
+   "age_h": 1085,
    "mature": true
   },
   {
@@ -375,7 +375,7 @@
    "likes": 10,
    "comments": 2,
    "score": 16,
-   "age_h": 1030,
+   "age_h": 1061,
    "mature": true
   },
   {
@@ -385,7 +385,7 @@
    "likes": 11,
    "comments": 0,
    "score": 11,
-   "age_h": 1006,
+   "age_h": 1037,
    "mature": true
   },
   {
@@ -395,7 +395,7 @@
    "likes": 24,
    "comments": 6,
    "score": 42,
-   "age_h": 982,
+   "age_h": 1013,
    "mature": true
   },
   {
@@ -405,7 +405,7 @@
    "likes": 19,
    "comments": 0,
    "score": 19,
-   "age_h": 958,
+   "age_h": 989,
    "mature": true
   },
   {
@@ -415,7 +415,7 @@
    "likes": 274,
    "comments": 26,
    "score": 352,
-   "age_h": 912,
+   "age_h": 943,
    "mature": true
   },
   {
@@ -425,7 +425,7 @@
    "likes": 22,
    "comments": 1,
    "score": 25,
-   "age_h": 864,
+   "age_h": 895,
    "mature": true
   },
   {
@@ -435,7 +435,7 @@
    "likes": 20,
    "comments": 0,
    "score": 20,
-   "age_h": 840,
+   "age_h": 871,
    "mature": true
   },
   {
@@ -445,7 +445,7 @@
    "likes": 6,
    "comments": 0,
    "score": 6,
-   "age_h": 816,
+   "age_h": 847,
    "mature": true
   },
   {
@@ -455,7 +455,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 792,
+   "age_h": 823,
    "mature": true
   },
   {
@@ -465,7 +465,7 @@
    "likes": 14,
    "comments": 0,
    "score": 14,
-   "age_h": 768,
+   "age_h": 799,
    "mature": true
   },
   {
@@ -475,7 +475,7 @@
    "likes": 37,
    "comments": 2,
    "score": 43,
-   "age_h": 744,
+   "age_h": 775,
    "mature": true
   },
   {
@@ -485,7 +485,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 725,
+   "age_h": 756,
    "mature": true
   },
   {
@@ -495,7 +495,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 720,
+   "age_h": 751,
    "mature": true
   },
   {
@@ -505,7 +505,7 @@
    "likes": 20,
    "comments": 1,
    "score": 23,
-   "age_h": 696,
+   "age_h": 727,
    "mature": true
   },
   {
@@ -515,7 +515,7 @@
    "likes": 7,
    "comments": 0,
    "score": 7,
-   "age_h": 677,
+   "age_h": 708,
    "mature": true
   },
   {
@@ -525,7 +525,7 @@
    "likes": 11,
    "comments": 1,
    "score": 14,
-   "age_h": 672,
+   "age_h": 703,
    "mature": true
   },
   {
@@ -535,7 +535,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 648,
+   "age_h": 679,
    "mature": true
   },
   {
@@ -545,7 +545,7 @@
    "likes": 6,
    "comments": 0,
    "score": 6,
-   "age_h": 629,
+   "age_h": 660,
    "mature": true
   },
   {
@@ -555,7 +555,7 @@
    "likes": 7,
    "comments": 0,
    "score": 7,
-   "age_h": 624,
+   "age_h": 655,
    "mature": true
   },
   {
@@ -565,7 +565,7 @@
    "likes": 8,
    "comments": 2,
    "score": 14,
-   "age_h": 600,
+   "age_h": 631,
    "mature": true
   },
   {
@@ -575,7 +575,7 @@
    "likes": 8,
    "comments": 1,
    "score": 11,
-   "age_h": 552,
+   "age_h": 583,
    "mature": true
   },
   {
@@ -585,7 +585,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 504,
+   "age_h": 535,
    "mature": true
   },
   {
@@ -595,7 +595,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 456,
+   "age_h": 487,
    "mature": true
   },
   {
@@ -605,7 +605,7 @@
    "likes": 35,
    "comments": 0,
    "score": 35,
-   "age_h": 408,
+   "age_h": 439,
    "mature": true
   },
   {
@@ -615,7 +615,7 @@
    "likes": 18,
    "comments": 0,
    "score": 18,
-   "age_h": 360,
+   "age_h": 391,
    "mature": true
   },
   {
@@ -625,37 +625,37 @@
    "likes": 5,
    "comments": 0,
    "score": 5,
-   "age_h": 312,
+   "age_h": 343,
    "mature": true
   },
   {
    "id": "2026-11-19_liste_film-gecesi",
    "format": "LİSTE",
    "slot": "18:00",
-   "likes": 9,
+   "likes": 10,
    "comments": 0,
-   "score": 9,
-   "age_h": 264,
+   "score": 10,
+   "age_h": 295,
    "mature": true
   },
   {
    "id": "2026-11-21_liste_tek-kisilik-sofra",
    "format": "LİSTE",
    "slot": "18:00",
-   "likes": 11,
+   "likes": 12,
    "comments": 0,
-   "score": 11,
-   "age_h": 216,
+   "score": 12,
+   "age_h": 247,
    "mature": true
   },
   {
    "id": "2026-11-23_liste_iki-gunluk-kacis",
    "format": "LİSTE",
    "slot": "18:00",
-   "likes": 6,
+   "likes": 7,
    "comments": 1,
-   "score": 9,
-   "age_h": 168,
+   "score": 10,
+   "age_h": 199,
    "mature": true
   },
   {
@@ -665,7 +665,7 @@
    "likes": 22,
    "comments": 0,
    "score": 22,
-   "age_h": 120,
+   "age_h": 151,
    "mature": true
   }
  ],
@@ -673,7 +673,7 @@
   {
    "date": "2026-04-27",
    "type": "REELS",
-   "likes": 58533,
+   "likes": 58516,
    "comments": 163,
    "caption": "Four Lions",
    "permalink": "https://www.instagram.com/reel/DXoUsCyMfXm/"
@@ -681,7 +681,7 @@
   {
    "date": "2026-04-06",
    "type": "REELS",
-   "likes": 37529,
+   "likes": 37514,
    "comments": 163,
    "caption": "Shrek the Third (2007), taht meselesi yüzünden istemediği bir sorumluluğun eşiğine gelen bir karakterin, kendi",
    "permalink": "https://www.instagram.com/reel/DWyNvIpDP-z/"
@@ -689,7 +689,7 @@
   {
    "date": "2026-04-03",
    "type": "REELS",
-   "likes": 24488,
+   "likes": 24478,
    "comments": 115,
    "caption": "Fantastic Mr. Fox (2009), sakin bir aile hayatı kurmaya çalışırken eski içgüdülerinden vazgeçemeyen bir tilkin",
    "permalink": "https://www.instagram.com/reel/DWqebDiDLC3/"
@@ -697,7 +697,7 @@
   {
    "date": "2026-06-13",
    "type": "REELS",
-   "likes": 14259,
+   "likes": 14258,
    "comments": 95,
    "caption": "964 Pinocchio (1991), hafızası silinmiş ve sokağa terk edilmiş bir sibernetik insanın, kim olduğunu anlamaya ç",
    "permalink": "https://www.instagram.com/reel/DZhX_PYs05V/"
@@ -713,7 +713,7 @@
   {
    "date": "2026-06-23",
    "type": "REELS",
-   "likes": 6898,
+   "likes": 6896,
    "comments": 202,
    "caption": "Narın Rengi (1969), ünlü bir ozanın hayatını alışılmış bir biyografi gibi anlatmak yerine, onun dünyasını şiir",
    "permalink": "https://www.instagram.com/reel/DZ7N93CsO3n/"
@@ -721,7 +721,7 @@
   {
    "date": "2026-07-16",
    "type": "REELS",
-   "likes": 4315,
+   "likes": 4314,
    "comments": 17,
    "caption": "İstanbul Hatırası: Köprüyü Geçmek (2005), İstanbul’u tarihî yapıları ya da turistik noktalarıyla değil, müziği",
    "permalink": "https://www.instagram.com/reel/Da2ctorsDpj/"
@@ -737,7 +737,7 @@
   {
    "date": "2026-05-08",
    "type": "REELS",
-   "likes": 3020,
+   "likes": 3019,
    "comments": 33,
    "caption": "Yeti (2026), Himalayalar’da kaybolan bir ekibi aramak için dağa çıkan insanların yaşadığı korku dolu olayları ",
    "permalink": "https://www.instagram.com/reel/DYFHzdjM7XY/"
@@ -745,7 +745,7 @@
   {
    "date": "2026-06-02",
    "type": "REELS",
-   "likes": 2529,
+   "likes": 2527,
    "comments": 37,
    "caption": "They Will Kill You (2026)",
    "permalink": "https://www.instagram.com/reel/DZFA-9IswUS/"
@@ -753,7 +753,7 @@
   {
    "date": "2026-08-10",
    "type": "REELS",
-   "likes": 2072,
+   "likes": 2071,
    "comments": 82,
    "caption": "The Invite (2026), evlilikleri sorunlu bir çiftin üst kattaki komşularını akşam yemeğine davet etmesiyle başlı",
    "permalink": "https://www.instagram.com/reel/Db3g4FGsHLo/"
@@ -769,7 +769,7 @@
   {
    "date": "2026-04-01",
    "type": "REELS",
-   "likes": 1295,
+   "likes": 1294,
    "comments": 10,
    "caption": "Four Lions (2010), son derece ciddi bir konuyu absürt mizah üzerinden ele alarak radikal düşüncenin içindeki ç",
    "permalink": "https://www.instagram.com/reel/DWmPUkRjDIj/"
@@ -793,7 +793,7 @@
   {
    "date": "2026-07-05",
    "type": "REELS",
-   "likes": 1154,
+   "likes": 1152,
    "comments": 16,
    "caption": "Watchmen (2009), maskeli kahramanların yasaklandığı alternatif bir dünyada geçiyor. Eski kahramanlardan birini",
    "permalink": "https://www.instagram.com/reel/DaZ8TmXMyby/"
@@ -809,7 +809,7 @@
   {
    "date": "2026-05-26",
    "type": "REELS",
-   "likes": 1070,
+   "likes": 1069,
    "comments": 1,
    "caption": "21 & Over (2013), ertesi gün hayatının en önemli mülakatına girecek olan Jeff’in, arkadaşlarının “sadece birka",
    "permalink": "https://www.instagram.com/reel/DYzHJ2osU2u/"
@@ -852,13 +852,13 @@
   },
   {
    "date": "2026-06-04",
-   "likes": 113,
+   "likes": 112,
    "comments": 8,
    "caption": "Animasyon devi Pixar son yıllarda ciddi bir krizle boğuşuyor. Bir zamanlar her yeni filmiyle gişeyi domine ede"
   },
   {
    "date": "2026-10-11",
-   "likes": 89,
+   "likes": 88,
    "comments": 12,
    "caption": "Gülerken suçlu hissettiren 5 kara komedi. Hepsinde ciddi, hatta korkunç bir mesele var; ama film seni o mesele"
   },
