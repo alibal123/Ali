@@ -1,6 +1,6 @@
-# Etkileşim raporu — 2026-12-01
+# Etkileşim raporu — 2026-12-03
 
-Takipçi: 26933 · Puan = beğeni + 3×yorum · 48 saatten genç gönderiler puana girmez.
+Takipçi: 26924 · Puan = beğeni + 3×yorum · 48 saatten genç gönderiler puana girmez.
 
 ## Format sıralaması (otomatik gönderiler)
 
@@ -35,74 +35,74 @@ Takipçi: 26933 · Puan = beğeni + 3×yorum · 48 saatten genç gönderiler pua
 
 ## Hesabın en çok tutan 10 gönderisi
 
-- 2026-04-27 REELS · 58516 beğeni · Four Lions
-- 2026-04-06 REELS · 37514 beğeni · Shrek the Third (2007), taht meselesi yüzünden istemediği bir sorumluluğun eşiğine gelen bir karakterin, kendi
-- 2026-04-03 REELS · 24478 beğeni · Fantastic Mr. Fox (2009), sakin bir aile hayatı kurmaya çalışırken eski içgüdülerinden vazgeçemeyen bir tilkin
-- 2026-06-13 REELS · 14258 beğeni · 964 Pinocchio (1991), hafızası silinmiş ve sokağa terk edilmiş bir sibernetik insanın, kim olduğunu anlamaya ç
-- 2026-04-05 REELS · 7499 beğeni · Duvara Karşı (2004), hayatla bağı zayıflamış iki insanın tesadüfi biçimde aynı noktada buluşmasını anlatırken,
-- 2026-06-23 REELS · 6896 beğeni · Narın Rengi (1969), ünlü bir ozanın hayatını alışılmış bir biyografi gibi anlatmak yerine, onun dünyasını şiir
+- 2026-04-27 REELS · 58500 beğeni · Four Lions
+- 2026-04-06 REELS · 37503 beğeni · Shrek the Third (2007), taht meselesi yüzünden istemediği bir sorumluluğun eşiğine gelen bir karakterin, kendi
+- 2026-04-03 REELS · 24469 beğeni · Fantastic Mr. Fox (2009), sakin bir aile hayatı kurmaya çalışırken eski içgüdülerinden vazgeçemeyen bir tilkin
+- 2026-06-13 REELS · 14250 beğeni · 964 Pinocchio (1991), hafızası silinmiş ve sokağa terk edilmiş bir sibernetik insanın, kim olduğunu anlamaya ç
+- 2026-04-05 REELS · 7498 beğeni · Duvara Karşı (2004), hayatla bağı zayıflamış iki insanın tesadüfi biçimde aynı noktada buluşmasını anlatırken,
+- 2026-06-23 REELS · 6891 beğeni · Narın Rengi (1969), ünlü bir ozanın hayatını alışılmış bir biyografi gibi anlatmak yerine, onun dünyasını şiir
 - 2026-07-16 REELS · 4314 beğeni · İstanbul Hatırası: Köprüyü Geçmek (2005), İstanbul’u tarihî yapıları ya da turistik noktalarıyla değil, müziği
-- 2026-06-29 REELS · 3803 beğeni · Bir Koyun Polisiyesi (2026), sessiz ve huzurlu bir köyde yaşayan koyunların, çobanlarının esrarengiz şekilde o
-- 2026-05-08 REELS · 3019 beğeni · Yeti (2026), Himalayalar’da kaybolan bir ekibi aramak için dağa çıkan insanların yaşadığı korku dolu olayları 
-- 2026-06-02 REELS · 2527 beğeni · They Will Kill You (2026)
+- 2026-06-29 REELS · 3802 beğeni · Bir Koyun Polisiyesi (2026), sessiz ve huzurlu bir köyde yaşayan koyunların, çobanlarının esrarengiz şekilde o
+- 2026-05-08 REELS · 3018 beğeni · Yeti (2026), Himalayalar’da kaybolan bir ekibi aramak için dağa çıkan insanların yaşadığı korku dolu olayları 
+- 2026-06-02 REELS · 2526 beğeni · They Will Kill You (2026)
 
 ## Gönderi bazında (otomatik)
 
 | Gönderi | Format | Saat | Beğeni | Yorum | Yaş (saat) |
 |---|---|---|---|---|---|
-| 2026-10-06_liste_turk-sinemasi | LİSTE | 18:40 | 108 | 29 | 1350 |
-| 2026-10-07_eslesme_sevdiysen | EŞLEŞTİRME | 20:00 | 21 | 0 | 1325 |
-| 2026-10-08_film_memories-of-murder | FİLM | 20:00 | 23 | 0 | 1301 |
-| 2026-10-08_haber_possible-love | HABER | 14:00 | 12 | 2 | 1307 |
-| 2026-10-09_haber_primetime | HABER | 14:00 | 12 | 1 | 1283 |
-| 2026-10-09_oyun_detaydan-filmi-bul | OYUN | 20:00 | 8 | 0 | 1277 |
-| 2026-10-10_haber_ask-ve-yasam | HABER | 14:00 | 8 | 0 | 1259 |
-| 2026-10-10_veri_izleyici-elestirmen | VERİ | 20:00 | 8 | 4 | 1253 |
-| 2026-10-11_haber_digger | HABER | 14:00 | 13 | 0 | 1235 |
-| 2026-10-11_liste_kara-komedi | LİSTE | 20:00 | 88 | 12 | 1229 |
-| 2026-10-12_film_kirmizi | FİLM | 20:00 | 15 | 0 | 1205 |
-| 2026-10-12_haber_fatherland | HABER | 14:00 | 9 | 4 | 1211 |
-| 2026-10-13_haber_clayface | HABER | 14:00 | 11 | 0 | 1187 |
-| 2026-10-13_liste_kafanin-icinde | LİSTE | 20:00 | 19 | 0 | 1181 |
-| 2026-10-14_haber_wildwood | HABER | 14:00 | 2 | 0 | 1163 |
-| 2026-10-14_karsilastirma_uzaylilarla-konusmak | KARŞILAŞTIRMA | 20:00 | 8 | 0 | 1157 |
-| 2026-10-15_film_the-menu | FİLM | 20:00 | 6 | 0 | 1133 |
-| 2026-10-15_haber_you-can-see-everything | HABER | 14:00 | 4 | 0 | 1137 |
-| 2026-10-16_oyun-haftanin-detaylari | OYUN | 20:00 | 7 | 0 | 1109 |
-| 2026-10-16_vizyon_bu-hafta | DİĞER | 14:00 | 13 | 0 | 1115 |
-| 2026-10-17_sahne_grand-budapest-oranlar | SAHNE | 20:00 | 18 | 0 | 1085 |
-| 2026-10-18_film_kayip-balik-nemo | FİLM | 20:00 | 10 | 2 | 1061 |
-| 2026-10-19_film_dogville | FİLM | 20:00 | 11 | 0 | 1037 |
-| 2026-10-20_film_schindler-tek-renk | FİLM | 20:00 | 24 | 6 | 1013 |
-| 2026-10-21_liste-7-oneri | LİSTE | 20:00 | 19 | 0 | 989 |
-| 2026-10-23_liste_gunlerce-pesini-birakmayan | LİSTE | 18:00 | 274 | 26 | 943 |
-| 2026-10-25_liste_akil-sagligina-zararlidir | LİSTE | 18:00 | 22 | 1 | 895 |
-| 2026-10-26_liste_keanu-son-sahnede-gonullu | LİSTE | 18:00 | 20 | 0 | 871 |
-| 2026-10-27_liste_unutanlar-kulubu | LİSTE | 18:00 | 6 | 0 | 847 |
-| 2026-10-28_liste_son-seans-kiyamet | LİSTE | 18:00 | 13 | 0 | 823 |
-| 2026-10-29_liste_hayati-sorgulatan-4-film | LİSTE | 18:00 | 14 | 0 | 799 |
-| 2026-10-30_liste_basa-sardiran-5-film | LİSTE | 18:00 | 37 | 2 | 775 |
-| 2026-10-31_liste_cadilar-bayrami-5-film | LİSTE | 18:00 | 8 | 0 | 751 |
-| 2026-10-31_vizyon_dunesday | DİĞER | 13:00 | 8 | 0 | 756 |
-| 2026-11-01_eslestirme_bunu-sevdiysen | DİĞER | 18:00 | 20 | 1 | 727 |
-| 2026-11-02_liste_2026-en-yuksek-puanli-5-film | LİSTE | 18:00 | 11 | 1 | 703 |
-| 2026-11-02_vizyon_kasim-takvimi | DİĞER | 13:00 | 7 | 0 | 708 |
-| 2026-11-03_liste_buyuyunce-vuran-animasyon | LİSTE | 18:00 | 8 | 0 | 679 |
-| 2026-11-04_liste_battaniye-filmleri | LİSTE | 18:00 | 7 | 0 | 655 |
-| 2026-11-04_vizyon_kadrosuyla-gundem | DİĞER | 13:00 | 6 | 0 | 660 |
-| 2026-11-05_liste_tek-mekanda-gecen-5-film | LİSTE | 18:00 | 8 | 2 | 631 |
-| 2026-11-07_liste_situationship | LİSTE | 18:00 | 8 | 1 | 583 |
-| 2026-11-09_liste_ghostlanma | LİSTE | 18:00 | 8 | 0 | 535 |
-| 2026-11-11_liste_red-flag | LİSTE | 18:00 | 13 | 0 | 487 |
-| 2026-11-13_liste_sessize-al | LİSTE | 18:00 | 35 | 0 | 439 |
-| 2026-11-15_liste_dort-yildiz | LİSTE | 18:00 | 18 | 0 | 391 |
-| 2026-11-17_liste_tesaduf | LİSTE | 18:00 | 5 | 0 | 343 |
-| 2026-11-19_liste_film-gecesi | LİSTE | 18:00 | 10 | 0 | 295 |
-| 2026-11-21_liste_tek-kisilik-sofra | LİSTE | 18:00 | 12 | 0 | 247 |
-| 2026-11-23_liste_iki-gunluk-kacis | LİSTE | 18:00 | 7 | 1 | 199 |
-| 2026-11-25_liste_alarm-ertele | LİSTE | 18:00 | 22 | 0 | 151 |
-| gun1_liste | LİSTE | 20:00 | 932 | 84 | 1469 |
-| gun2_incendies | FİLM | 20:00 | 22 | 2 | 1445 |
-| gun3_belgesel | BELGESEL | 20:00 | 10 | 0 | 1421 |
-| gun4_oyun | OYUN | 20:00 | 23 | 7 | 1397 |
-| gun5_jagten | FİLM | 20:00 | 51 | 2 | 1373 |
+| 2026-10-06_liste_turk-sinemasi | LİSTE | 18:40 | 108 | 29 | 1379 |
+| 2026-10-07_eslesme_sevdiysen | EŞLEŞTİRME | 20:00 | 21 | 0 | 1354 |
+| 2026-10-08_film_memories-of-murder | FİLM | 20:00 | 23 | 0 | 1330 |
+| 2026-10-08_haber_possible-love | HABER | 14:00 | 12 | 2 | 1336 |
+| 2026-10-09_haber_primetime | HABER | 14:00 | 12 | 1 | 1312 |
+| 2026-10-09_oyun_detaydan-filmi-bul | OYUN | 20:00 | 8 | 0 | 1306 |
+| 2026-10-10_haber_ask-ve-yasam | HABER | 14:00 | 8 | 0 | 1288 |
+| 2026-10-10_veri_izleyici-elestirmen | VERİ | 20:00 | 8 | 4 | 1282 |
+| 2026-10-11_haber_digger | HABER | 14:00 | 13 | 0 | 1264 |
+| 2026-10-11_liste_kara-komedi | LİSTE | 20:00 | 88 | 12 | 1258 |
+| 2026-10-12_film_kirmizi | FİLM | 20:00 | 15 | 0 | 1234 |
+| 2026-10-12_haber_fatherland | HABER | 14:00 | 9 | 4 | 1240 |
+| 2026-10-13_haber_clayface | HABER | 14:00 | 11 | 0 | 1216 |
+| 2026-10-13_liste_kafanin-icinde | LİSTE | 20:00 | 19 | 0 | 1210 |
+| 2026-10-14_haber_wildwood | HABER | 14:00 | 2 | 0 | 1192 |
+| 2026-10-14_karsilastirma_uzaylilarla-konusmak | KARŞILAŞTIRMA | 20:00 | 8 | 0 | 1186 |
+| 2026-10-15_film_the-menu | FİLM | 20:00 | 6 | 0 | 1162 |
+| 2026-10-15_haber_you-can-see-everything | HABER | 14:00 | 4 | 0 | 1167 |
+| 2026-10-16_oyun-haftanin-detaylari | OYUN | 20:00 | 7 | 0 | 1138 |
+| 2026-10-16_vizyon_bu-hafta | DİĞER | 14:00 | 13 | 0 | 1144 |
+| 2026-10-17_sahne_grand-budapest-oranlar | SAHNE | 20:00 | 18 | 0 | 1114 |
+| 2026-10-18_film_kayip-balik-nemo | FİLM | 20:00 | 10 | 2 | 1090 |
+| 2026-10-19_film_dogville | FİLM | 20:00 | 11 | 0 | 1066 |
+| 2026-10-20_film_schindler-tek-renk | FİLM | 20:00 | 24 | 6 | 1042 |
+| 2026-10-21_liste-7-oneri | LİSTE | 20:00 | 19 | 0 | 1018 |
+| 2026-10-23_liste_gunlerce-pesini-birakmayan | LİSTE | 18:00 | 274 | 26 | 972 |
+| 2026-10-25_liste_akil-sagligina-zararlidir | LİSTE | 18:00 | 22 | 1 | 924 |
+| 2026-10-26_liste_keanu-son-sahnede-gonullu | LİSTE | 18:00 | 20 | 0 | 900 |
+| 2026-10-27_liste_unutanlar-kulubu | LİSTE | 18:00 | 6 | 0 | 876 |
+| 2026-10-28_liste_son-seans-kiyamet | LİSTE | 18:00 | 13 | 0 | 852 |
+| 2026-10-29_liste_hayati-sorgulatan-4-film | LİSTE | 18:00 | 14 | 0 | 828 |
+| 2026-10-30_liste_basa-sardiran-5-film | LİSTE | 18:00 | 37 | 2 | 804 |
+| 2026-10-31_liste_cadilar-bayrami-5-film | LİSTE | 18:00 | 8 | 0 | 780 |
+| 2026-10-31_vizyon_dunesday | DİĞER | 13:00 | 8 | 0 | 785 |
+| 2026-11-01_eslestirme_bunu-sevdiysen | DİĞER | 18:00 | 20 | 1 | 756 |
+| 2026-11-02_liste_2026-en-yuksek-puanli-5-film | LİSTE | 18:00 | 11 | 1 | 732 |
+| 2026-11-02_vizyon_kasim-takvimi | DİĞER | 13:00 | 7 | 0 | 737 |
+| 2026-11-03_liste_buyuyunce-vuran-animasyon | LİSTE | 18:00 | 8 | 0 | 708 |
+| 2026-11-04_liste_battaniye-filmleri | LİSTE | 18:00 | 7 | 0 | 684 |
+| 2026-11-04_vizyon_kadrosuyla-gundem | DİĞER | 13:00 | 6 | 0 | 689 |
+| 2026-11-05_liste_tek-mekanda-gecen-5-film | LİSTE | 18:00 | 8 | 2 | 660 |
+| 2026-11-07_liste_situationship | LİSTE | 18:00 | 8 | 1 | 612 |
+| 2026-11-09_liste_ghostlanma | LİSTE | 18:00 | 8 | 0 | 564 |
+| 2026-11-11_liste_red-flag | LİSTE | 18:00 | 13 | 0 | 516 |
+| 2026-11-13_liste_sessize-al | LİSTE | 18:00 | 35 | 0 | 468 |
+| 2026-11-15_liste_dort-yildiz | LİSTE | 18:00 | 18 | 0 | 420 |
+| 2026-11-17_liste_tesaduf | LİSTE | 18:00 | 5 | 0 | 372 |
+| 2026-11-19_liste_film-gecesi | LİSTE | 18:00 | 10 | 0 | 324 |
+| 2026-11-21_liste_tek-kisilik-sofra | LİSTE | 18:00 | 12 | 0 | 276 |
+| 2026-11-23_liste_iki-gunluk-kacis | LİSTE | 18:00 | 7 | 1 | 228 |
+| 2026-11-25_liste_alarm-ertele | LİSTE | 18:00 | 24 | 0 | 180 |
+| gun1_liste | LİSTE | 20:00 | 932 | 84 | 1498 |
+| gun2_incendies | FİLM | 20:00 | 22 | 2 | 1474 |
+| gun3_belgesel | BELGESEL | 20:00 | 10 | 0 | 1450 |
+| gun4_oyun | OYUN | 20:00 | 23 | 7 | 1426 |
+| gun5_jagten | FİLM | 20:00 | 51 | 2 | 1402 |
