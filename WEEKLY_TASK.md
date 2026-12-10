@@ -7,6 +7,16 @@ Ali tamamen otomatik istiyor: onay bekleme, hazırla, zamanla. Sonunda önizleme
 Son durum (10 Aralık 2026): 7–25 Kasım arasında 2 günde bir 18:00'de liste gönderisi çıktı. 25 Kasım'dan sonra `schedule.json`'da kayıt yok.
 Ali yeni bir takvim söylemedikçe bu kalıbı sürdür.
 
+## REELS DENEMESİ (10 Aralık 2026 – 7 Ocak 2027): bu bölüm aşağıdakilerin üstündedir
+Ali 10 Aralık'ta karusel üretimini durdurup Reels denemesini başlattı. Nedeni: hesabın verisinde Reels, aynı aylarda karuselin 5,7–8,4 katı etkileşim alıyor (Komuta Merkezi belgesi).
+- **Sıklık:** haftada 3 Reels; pazartesi, çarşamba ve cuma 18:00. Bu dönemde karusel hazırlama.
+- **Üretim:** `python3 tools/reels/make_reel.py --src <film dosyası> --start <sahne> --dur 15-25 --hook "1. satır|2. satır" --id <YYYY-MM-DD>_reels_<kısa-ad> --caption <dosya>`. Araç sahneyi gerçek dikey (9:16) kırpar, kanca yazısını animasyonla ekler, sesi -14 LUFS'e getirir ve `posts/<id>/` altına reel.mp4, cover.jpg ve caption.txt yazar.
+- **Kaynak:** Ali'nin Mac'teki `~/Downloads/FİLMLER/` klasörü; Mac'e ulaşılamıyorsa o gün üretme, Ali'ye bildir. 4K kaynak varsa onu seç (1080p kaynakta araç büyütme uyarısı verir).
+- **Film ve kanca seçimi:** hesabın en çok tutan Reels'leri kült, tuhaf, animasyon ve Türk filmleri (Four Lions, Shrek, Fantastic Mr. Fox, 964 Pinocchio, Duvara Karşı). Sahne tek başına merak uyandırmalı, spoiler vermemeli; çıplaklık ve ağır şiddet yok. Kanca 2 satır, satır başına en çok 20 karakter.
+- **Açıklama:** film adı (yıl) ile başlayan 2–3 kısa paragraf, sonunda yoruma çeken tek soru, hashtag yok.
+- **Takvim kaydı:** `{"id", "folder": "posts/<id>", "publish_at": "YYYY-MM-DDT18:00", "platforms": ["instagram"], "status": "planned", "kind": "reels"}`. Yayın betiği `kind: reels` kaydını tek başına Reels olarak paylaşır.
+- **Ölçüt (7 Ocak):** `python3 scripts/analyze.py` ile deneme Reels'lerinin medyan puanı (beğeni + 3 × yorum). 60'ın üstündeyse Reels hattı kalıcı olur; altındaysa Ali'ye hesabı dondurma önerisi götürülür.
+
 ## Takvim
 - **18:00 gönderisi:** hesabın en çok tutan tarzı. Film listeleri, "bunu sevdiysen şunu izle", animasyon, Türk sineması ve ruh hali listeleri olabilir. Her gönderi farklı konu ve türde olsun, art arda aynı format gelmesin. Çok karanlık konular seçme.
 - **13:00 gönderisi (Ali açarsa):** yaklaşan veya güncel vizyon filmleri. Kuralları `VIZYON_TASK.md` dosyasında.

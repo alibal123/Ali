@@ -51,7 +51,42 @@ def wait_ready(container_id, tries=30):
     raise RuntimeError(f"container {container_id} zamanında hazır olmadı")
 
 
+def is_reel(post):
+    """Reels gönderisi: kind "reels" ya da klasörde tek bir .mp4 (cover.jpg dışında görsel yok)."""
+    if post.get("kind") == "reels":
+        return True
+    files = [f.lower() for f in os.listdir(post["folder"])]
+    vids = [f for f in files if f.endswith(".mp4")]
+    imgs = [f for f in files if f.endswith((".jpg", ".jpeg")) and f != "cover.jpg"]
+    return len(vids) == 1 and not imgs
+
+
+def publish_reel(post):
+    folder = post["folder"]
+    video = sorted(f for f in os.listdir(folder) if f.lower().endswith(".mp4"))[0]
+    caption = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
+    q = urllib.parse.quote(video)
+    extra = {}
+    if os.path.exists(os.path.join(folder, "cover.jpg")):
+        extra["cover_url"] = f"{RAW}/{folder}/cover.jpg"
+    print(f"[{post['id']}] Reels: {video}, açıklama {len(caption)} karakter")
+    if DRY:
+        return "dry-run"
+    try:
+        c = call("POST", f"{IG_USER}/media", media_type="REELS", video_url=f"{CDN}/{folder}/{q}",
+                 caption=caption, share_to_feed="true", **extra)["id"]
+        wait_ready(c, tries=90)  # Reels işlenmesi birkaç dakika sürebilir
+    except RuntimeError as ex:
+        print(f"Reels jsDelivr ile hata verdi ({ex}); GitHub raw adresiyle yeniden deneniyor")
+        c = call("POST", f"{IG_USER}/media", media_type="REELS", video_url=f"{RAW}/{folder}/{q}",
+                 caption=caption, share_to_feed="true", **extra)["id"]
+        wait_ready(c, tries=90)
+    return call("POST", f"{IG_USER}/media_publish", creation_id=c)["id"]
+
+
 def publish_instagram(post):
+    if is_reel(post):
+        return publish_reel(post)
     folder = post["folder"]
     items = sorted(f for f in os.listdir(folder) if f.lower().endswith((".jpg", ".jpeg", ".mp4")))[:10]
     caption = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
@@ -125,7 +160,27 @@ def tt_token():
     return TT_ACCESS
 
 
+def publish_tiktok_video(post):
+    folder = post["folder"]
+    video = sorted(f for f in os.listdir(folder) if f.lower().endswith(".mp4"))[0]
+    caption = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
+    url = f"{TT_MEDIA_BASE}/{folder}/{urllib.parse.quote(video)}"
+    print(f"[{post['id']}] TikTok video: {video}, gizlilik {TT_PRIVACY}")
+    if DRY:
+        return "dry-run"
+    body = {"post_info": {"title": caption[:2200], "privacy_level": TT_PRIVACY,
+                          "disable_comment": False, "disable_duet": False, "disable_stitch": False},
+            "source_info": {"source": "PULL_FROM_URL", "video_url": url}}
+    res = tt_post("post/publish/video/init/", body, tt_token())
+    err = res.get("error", {})
+    if err.get("code") not in (None, "ok"):
+        raise RuntimeError(f"TikTok: {err}")
+    return res["data"]["publish_id"]
+
+
 def publish_tiktok(post):
+    if is_reel(post):
+        return publish_tiktok_video(post)
     folder = post["folder"]
     items = sorted(f for f in os.listdir(folder) if f.lower().endswith((".jpg", ".jpeg")))[:35]
     caption = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
@@ -178,10 +233,14 @@ def check():
         print(f"UYARI: IG_USER_ID ({IG_USER}) hesapla eşleşmiyor ({me.get('user_id')})")
     sched = json.load(open("schedule.json", encoding="utf-8"))
     for post in sched["posts"]:
-        f = sorted(x for x in os.listdir(post["folder"]) if x.endswith(".jpg"))[0]
-        u = f"{RAW}/{post['folder']}/{f}"
-        with urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=30) as r:
-            print(f"[{post['id']}] {post['publish_at']} → görsel erişilebilir ({r.status}, {r.headers.get('Content-Type')})")
+        if not os.path.isdir(post["folder"]):
+            print(f"[{post['id']}] UYARI klasör yok: {post['folder']}")
+            continue
+        jpgs = sorted(x for x in os.listdir(post["folder"]) if x.endswith(".jpg"))
+        if jpgs:
+            u = f"{RAW}/{post['folder']}/{jpgs[0]}"
+            with urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=30) as r:
+                print(f"[{post['id']}] {post['publish_at']} → görsel erişilebilir ({r.status}, {r.headers.get('Content-Type')})")
         for v in sorted(x for x in os.listdir(post["folder"]) if x.endswith(".mp4")):
             vu = f"{CDN}/{post['folder']}/{v}"
             try:
