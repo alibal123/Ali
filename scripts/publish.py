@@ -182,10 +182,12 @@ def publish_tiktok(post):
     if is_reel(post):
         return publish_tiktok_video(post)
     folder = post["folder"]
-    items = sorted(f for f in os.listdir(folder) if f.lower().endswith((".jpg", ".jpeg")))[:35]
+    # posts/<id>/tiktok/ varsa TikTok'a 9:16 (1080x1920) sürümü gider, yoksa Instagram slaytları
+    img_dir = os.path.join(folder, "tiktok") if os.path.isdir(os.path.join(folder, "tiktok")) else folder
+    items = sorted(f for f in os.listdir(img_dir) if f.lower().endswith((".jpg", ".jpeg")))[:35]
     caption = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
     title = " ".join(caption.split())[:90]  # TikTok foto başlığı en çok 90 karakter
-    urls = [f"{TT_MEDIA_BASE}/{folder}/{urllib.parse.quote(f)}" for f in items]
+    urls = [f"{TT_MEDIA_BASE}/{img_dir}/{urllib.parse.quote(f)}" for f in items]
     print(f"[{post['id']}] TikTok: {len(urls)} görsel, gizlilik {TT_PRIVACY}")
     if DRY:
         return "dry-run"
