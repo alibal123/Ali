@@ -203,6 +203,61 @@ def publish_tiktok(post):
     return res["data"]["publish_id"]
 
 
+# ---------------------------------------------------------------- YouTube Shorts
+# Gizli değişkenler: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (Google Cloud > YouTube Data API v3, OAuth "Masaüstü uygulaması").
+# Kurulum adımları: docs/youtube-kurulum.md. Değişkenler yoksa YouTube adımı sessizce atlanır.
+YT_ID = os.environ.get("YT_CLIENT_ID", "")
+YT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
+YT_REFRESH = os.environ.get("YT_REFRESH_TOKEN", "")
+YT_PRIVACY = os.environ.get("YT_PRIVACY", "public")
+
+
+def yt_enabled():
+    return bool(YT_ID and YT_SECRET and YT_REFRESH)
+
+
+def yt_token():
+    data = urllib.parse.urlencode({"client_id": YT_ID, "client_secret": YT_SECRET,
+                                   "refresh_token": YT_REFRESH, "grant_type": "refresh_token"}).encode()
+    with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=data), timeout=60) as r:
+        return json.load(r)["access_token"]
+
+
+def publish_youtube(post):
+    """Dikey (9:16) videoyu YouTube Shorts olarak yükler. Başlık: youtube_title.txt ya da açıklamanın ilk satırı."""
+    folder = post["folder"]
+    videos = sorted(f for f in os.listdir(folder) if f.lower().endswith(".mp4"))
+    if not videos:
+        raise RuntimeError("YouTube: klasörde .mp4 yok")
+    path = os.path.join(folder, videos[0])
+    caption = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
+    tpath = os.path.join(folder, "youtube_title.txt")
+    title = open(tpath, encoding="utf-8").read().strip() if os.path.exists(tpath) else caption.splitlines()[0]
+    title = title.replace("<", "").replace(">", "")[:90].rstrip()
+    if "#shorts" not in title.lower():
+        title = f"{title} #Shorts"[:100]
+    desc = (caption + "\n\n#Shorts #film #sinema").replace("<", "").replace(">", "")[:4900]
+    print(f"[{post['id']}] YouTube Shorts: {videos[0]}, gizlilik {YT_PRIVACY}")
+    if DRY:
+        return "dry-run"
+    token = yt_token()
+    meta = {"snippet": {"title": title, "description": desc, "categoryId": "1", "defaultLanguage": "tr"},
+            "status": {"privacyStatus": YT_PRIVACY, "selfDeclaredMadeForKids": False}}
+    size = os.path.getsize(path)
+    init = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        data=json.dumps(meta).encode(), method="POST",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
+    with urllib.request.urlopen(init, timeout=60) as r:
+        upload_url = r.headers["Location"]
+    with open(path, "rb") as fh:
+        up = urllib.request.Request(upload_url, data=fh.read(), method="PUT",
+                                    headers={"Authorization": f"Bearer {token}", "Content-Type": "video/mp4"})
+        with urllib.request.urlopen(up, timeout=600) as r:
+            return json.load(r)["id"]
+
+
 def _norm(s):
     return " ".join((s or "").split())
 
@@ -303,6 +358,12 @@ def main():
                 except Exception as tex:  # TikTok hatası Instagram sonucunu bozmasın
                     post["tiktok_error"] = str(tex)[:400]
                     print(f"[{post['id']}] TikTok HATA: {tex}", file=sys.stderr)
+            if "youtube" in post["platforms"] and "youtube" not in results and yt_enabled() and is_reel(post):
+                try:
+                    results["youtube"] = publish_youtube(post)
+                except Exception as yex:  # YouTube hatası Instagram sonucunu bozmasın
+                    post["youtube_error"] = str(yex)[:400]
+                    print(f"[{post['id']}] YouTube HATA: {yex}", file=sys.stderr)
             post["status"] = "published"
             post.pop("error", None)
             post["published_at"] = now.isoformat(timespec="minutes")

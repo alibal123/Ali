@@ -53,12 +53,12 @@ FILMS = [
          who=["Reed Richards · Pedro Pascal", "Sue Storm · Vanessa Kirby", "Ben Grimm · Ebon Moss-Bachrach"],
          why="Doomsday'de kahramanlar üç ayrı evrenden geliyor. Bunlardan biri Fantastic Four'un evreni. Onlarla tanışmadan girme."),
     dict(t="Captain America: Brave New World", y="2025 · Julius Onah", hero="sam", acc="#ff4a4a", bg="#1d0709",
-         who=["Captain America · Anthony Mackie", "Falcon · Danny Ramirez"],
+         who=["Captain America · Anthony Mackie"],
          why="Kalkan artık Sam Wilson'da. Anthony Mackie, Doomsday'e Captain America olarak giriyor."),
     dict(t="Black Panther: Wakanda Forever", y="2022 · Ryan Coogler", hero="shuri", acc="#b98cff", bg="#130b22",
          who=["Shuri · Letitia Wright", "M'Baku · Winston Duke", "Namor · Tenoch Huerta Mejía"],
          why="Shuri, M'Baku, Namor ve Namora. Wakanda'nın ve Talokan'ın yüzleri Doomsday'de de var."),
-    dict(t="X2", y="2003 · Bryan Singer", hero="xavier", acc="#ffcf3a", bg="#1a1503",
+    dict(t="X2", y="2003 · X-Men serisinin ikinci filmi", hero="xavier", acc="#ffcf3a", bg="#1a1503",
          who=["Charles Xavier · Patrick Stewart", "Magneto · Ian McKellen", "Cyclops · James Marsden"],
          why="Xavier, Magneto, Cyclops, Mystique ve Nightcrawler aynı filmde. O kadronun oyuncuları yıllar sonra Doomsday için yeniden bir arada."),
 ]
@@ -86,29 +86,29 @@ def p1_film(f, i, d, total):
 <div class="abs" style="left:52px;top:{f.top - 30}px;font:400 330px/1 Anton;color:{d['acc']};opacity:.95">{n}</div>
 <div class="abs" style="right:{f.right}px;top:{f.top + 20}px;width:420px;height:{560 if not f.tt else 640}px;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);border:3px solid {d['acc']}">
   <div style="width:100%;height:100%;background:url({CU}/{d['hero']}.jpg) 50% 30%/cover"></div></div>
-<div class="abs" style="left:64px;right:{f.right + 60}px;bottom:{f.bot + 40}px">
+<div class="abs" style="left:64px;right:{f.right + 60}px;bottom:{f.bot + 60}px">
   <div style="font:400 {92 if len(d['t']) < 22 else 74}px/1.0 Anton;color:#fff;text-transform:uppercase">{EN(d['t'])}</div>
-  <div class="osw" style="font-size:22px;color:{d['acc']};margin:16px 0 22px">{d['y']}</div>
+  <div class="osw" style="font-size:22px;color:{d['acc']};margin:16px 0 22px">{EN(d['y'])}</div>
   <div style="font:500 33px/1.42 Inter;color:#f2f2f2">{d['why']}</div>
   <div class="osw" style="font-size:19px;color:#fff;opacity:.6;margin:30px 0 4px">Doomsday'de göreceğin yüzler</div>
   <div style="font:600 25px/1.2 Inter;color:#fff">{who}</div>
 </div>"""
         lg = logo(f, "white", "br", 58)
-        pg = pager(f, n + 1, total, "#fff", "tr")
+        pg = pager(f, n + 1, total, "#fff", "bl")
     else:            # düzen B: üstte renk bloğu ve başlık, altta karakter kesiti şeridi
-        blk = 640 if not f.tt else 860
+        blk = 600 if not f.tt else 820
         body = f"""
 <div class="abs" style="left:0;right:0;top:0;height:{blk}px;background:{d['acc']}"></div>
 <div class="abs" style="left:0;right:0;top:{blk}px;bottom:0;background:{d['bg']}"></div>
 <div class="abs osw" style="left:64px;top:{f.top + 10}px;font-size:24px;color:{d['bg']}">Ödev {n} / 6</div>
 <div class="abs" style="left:60px;right:{f.right + 300}px;top:{f.top + 80}px;font:400 {96 if len(d['t']) < 22 else 76}px/.98 Anton;color:{d['bg']};text-transform:uppercase">{EN(d['t'])}</div>
-<div class="abs osw" style="left:64px;top:{blk - 70}px;font-size:22px;color:{d['bg']}">{d['y']}</div>
+<div class="abs osw" style="left:64px;top:{blk - 70}px;font-size:22px;color:{d['bg']}">{EN(d['y'])}</div>
 <div class="abs" style="right:{f.right}px;top:{blk - 380}px;width:300px;height:420px;border-radius:200px 200px 24px 24px;overflow:hidden;border:6px solid {d['bg']};box-shadow:0 24px 60px rgba(0,0,0,.45)">
   <div style="width:100%;height:100%;background:url({CU}/{d['hero']}.jpg) 50% 25%/cover"></div></div>
 <div class="abs" style="left:64px;right:{f.right}px;top:{blk + 90}px">
-  <div style="font:500 34px/1.42 Inter;color:#f4f4f4">{d['why']}</div>
-  <div class="osw" style="font-size:19px;color:{d['acc']};margin:34px 0 4px">Doomsday'de göreceğin yüzler</div>
-  <div style="font:600 25px/1.2 Inter;color:#fff">{who}</div>
+  <div style="font:500 40px/1.4 Inter;color:#f4f4f4">{d['why']}</div>
+  <div class="osw" style="font-size:21px;color:{d['acc']};margin:44px 0 6px">Doomsday'de göreceğin yüzler</div>
+  <div style="font:600 30px/1.25 Inter;color:#fff">{who}</div>
 </div>"""
         lg = logo(f, "white", "br", 58)
         pg = pager(f, n + 1, total, "#fff", "bl")
@@ -158,7 +158,7 @@ TEAMS = [
          people=[("Chris Evans", "Steve Rogers"), ("Chris Hemsworth", "Thor"), ("Anthony Mackie", "Captain America"),
                  ("Paul Rudd", "Ant-Man"), ("Simu Liu", "Shang-Chi"), ("Letitia Wright", "Shuri"),
                  ("Winston Duke", "M'Baku"), ("Tenoch Huerta Mejía", "Namor"), ("Florence Pugh", "Yelena"),
-                 ("Sebastian Stan", "Bucky"), ("David Harbour", "Red Guardian"), ("Tom Hiddleston", "Loki")]),
+                 ("Sebastian Stan", "Bucky"), ("David Harbour", "Red Guardian"), ("Hannah John-Kamen", "Ghost")]),
     dict(no="2", name="Fantastic Four", short="Kendi evrenlerinden geliyorlar", acc="#5ec8ff", bg="#03121c",
          crops=["reed"],
          people=[("Pedro Pascal", "Reed Richards"), ("Vanessa Kirby", "Sue Storm"),
@@ -184,8 +184,8 @@ def p2_cover(f):
 
 def p2_villain(f, total):
     return page(f, f"""
-<div class="bg" style="background-image:url({DOOM(4)});background-position:50% 60%;filter:brightness(.75)"></div>
-<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(2,8,4,.95) 0%,rgba(2,8,4,.75) 45%,rgba(2,8,4,.1) 100%)"></div>
+<div class="bg" style="background-image:url({DOOM(5)});background-position:24% 40%;filter:brightness(.85) saturate(.9)"></div>
+<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(2,8,4,.97) 0%,rgba(2,8,4,.85) 42%,rgba(2,8,4,0) 75%)"></div>
 <div class="abs osw" style="left:64px;top:{f.top + 10}px;font-size:22px;color:#7dff9a">Kötü adam</div>
 <div class="abs" style="left:60px;top:{f.top + 70}px;font:400 150px/.88 Anton;color:#fff;text-transform:uppercase">Doctor<br>Doom</div>
 <div class="abs" style="left:64px;top:{f.top + 370}px;width:600px">
@@ -200,10 +200,10 @@ def p2_team(f, i, t, total):
     n_ppl = len(t["people"])
     big = n_ppl <= 4
     cols = 1 if big else 2
-    fs = 46 if big else 28
-    ppl = "".join(f"""<div style="padding:{18 if big else 12}px 0;border-top:1px solid {t['acc']}55;break-inside:avoid">
+    fs = 54 if big else 34
+    ppl = "".join(f"""<div style="padding:{26 if big else 17}px 0;border-top:1px solid {t['acc']}55;break-inside:avoid">
   <div style="font:700 {fs}px/1.1 Inter;color:#fff">{EN(a)}</div>
-  <div class="osw" style="font-size:{22 if big else 17}px;color:{t['acc']};margin-top:6px">{EN(c)}</div></div>""" for a, c in t["people"])
+  <div class="osw" style="font-size:{24 if big else 19}px;color:{t['acc']};margin-top:8px">{EN(c)}</div></div>""" for a, c in t["people"])
     strip_h = 300 if not f.tt else 360
     crops = "".join(f'<div style="flex:1;background:url({CU}/{c}.jpg) 50% 25%/cover;border-right:4px solid {t["bg"]}"></div>' for c in t["crops"])
     return page(f, f"""
@@ -231,8 +231,8 @@ def p2_numbers(f, total):
 <div class="abs osw" style="left:64px;top:{f.top + 10}px;font-size:22px;color:#ffcf3a">Gişe yarışı</div>
 <div class="abs" style="left:60px;right:{f.right}px;top:{f.top + 60}px;font:400 104px/.95 Anton;color:#fff;text-transform:uppercase">Rekor<br>kırılır mı?</div>
 <div class="abs" style="left:64px;right:{f.right}px;top:{f.top + 330}px">
-  {row("50 MİLYON $", "Eylül başında, vizyona aylar varken satılan ön satış biletleri.", "#ffcf3a")}
-  {row("400 MİLYON $", "ABD'de açılış hafta sonu için dile getirilen en yüksek tahminler.", "#fff")}
+  {row("50 MİLYON $", "Eylül başına kadar, vizyona üç ay varken satılan ön satış biletleri.", "#ffcf3a")}
+  {row("~400 MİLYON $", "ABD açılış hafta sonu tahminleri bu rakama kadar çıkıyor.", "#fff")}
   {row("360 MİLYON $", f"Kırılması gereken rekor: {EN('Spider-Man: Brand New Day')}. {EN('Endgame')} 357 milyonda kalmıştı.", "#ff4a4a")}
 </div>
 <div class="abs" style="left:64px;right:{f.right}px;bottom:{f.bot - 10}px;font:500 18px/1.4 Inter;color:#fff;opacity:.55">Kaynak: Boxoffice Pro, Sacnilk, Wikipedia. Tahminler, sonuç değil.</div>
