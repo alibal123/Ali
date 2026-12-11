@@ -160,7 +160,7 @@ TEAMS = [
                  ("Winston Duke", "M'Baku"), ("Tenoch Huerta Mejía", "Namor"), ("Florence Pugh", "Yelena"),
                  ("Sebastian Stan", "Bucky"), ("David Harbour", "Red Guardian"), ("Hannah John-Kamen", "Ghost")]),
     dict(no="2", name="Fantastic Four", short="Kendi evrenlerinden geliyorlar", acc="#5ec8ff", bg="#03121c",
-         note="Reed, Sue, Johnny ve Ben, Avengers'ın dünyasından değil, kendi evrenlerinden geliyor. Doomsday'deki üç evrenden biri onların.",
+         note="Avengers'ın dünyasından değil, kendi evrenlerinden geliyorlar.",
          crops=["reed"],
          people=[("Pedro Pascal", "Reed Richards"), ("Vanessa Kirby", "Sue Storm"),
                  ("Joseph Quinn", "Johnny Storm"), ("Ebon Moss-Bachrach", "Ben Grimm")]),
@@ -186,11 +186,11 @@ def p2_cover(f):
 
 def p2_villain(f, total):
     return page(f, f"""
-<div class="bg" style="background-image:url({DOOM(5)});background-position:24% 40%;filter:brightness(.85) saturate(.9);transform:scaleX(-1) scale(1.18);transform-origin:70% 35%"></div>
-<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(2,8,4,.97) 0%,rgba(2,8,4,.85) 42%,rgba(2,8,4,0) 75%)"></div>
+<div class="bg" style="background-image:url({DOOM(5)});background-position:38% 35%;filter:brightness(.9) saturate(.9)"></div>
+<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(2,8,4,.97) 0%,rgba(2,8,4,.88) 40%,rgba(2,8,4,0) 68%)"></div>
 <div class="abs osw" style="left:64px;top:{f.top + 10}px;font-size:22px;color:#7dff9a">Kötü adam</div>
 <div class="abs" style="left:60px;top:{f.top + 70}px;font:400 150px/.88 Anton;color:#fff;text-transform:uppercase">Doctor<br>Doom</div>
-<div class="abs" style="left:64px;top:{f.top + 370}px;width:600px">
+<div class="abs" style="left:64px;top:{f.top + 370}px;width:520px">
   <div style="font:700 46px/1.15 Inter;color:#7dff9a">Robert Downey Jr.</div>
   <div style="font:500 32px/1.45 Inter;color:#eef3ef;margin-top:22px">Yıllarca Iron Man'i oynayan isim bu kez maskenin arkasında. Filmi, {EN('Infinity War')} ve {EN('Endgame')}'in yönetmenleri Russo kardeşler çekti.</div>
 </div>
@@ -219,7 +219,7 @@ def p2_team(f, i, t, total):
 </div>
 <div class="abs" style="left:64px;right:{f.right}px;top:{strip_h + 190}px">
   <div style="column-count:{cols};column-gap:48px">{ppl}</div>
-  <div style="font:500 34px/1.42 Inter;color:#e9e9e9;margin-top:50px;padding-top:30px;border-top:4px solid {t['acc']}">{t.get('note', '')}</div>
+  {f"<div style='font:500 34px/1.42 Inter;color:#e9e9e9;margin-top:44px;padding-top:28px;border-top:4px solid {t['acc']}'>{t['note']}</div>" if t.get('note') else ''}
 </div>
 {pager(f, i + 3, total, "#fff", "bl")}{logo(f, "white", "br", 58)}
 """, t["bg"])
