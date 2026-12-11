@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T19:51+00:00",
- "followers": 26848,
+ "generated_at": "2026-12-11T21:02+00:00",
+ "followers": 26829,
  "scoring": "beğeni + 3×yorum; 48 saatten genç gönderiler hariç",
  "formats": {
   "BELGESEL": {
@@ -42,7 +42,7 @@
   "LİSTE": {
    "n": 27,
    "median": 14,
-   "best": 1182,
+   "best": 1181,
    "adjusted": 14.0
   },
   "OYUN": {
@@ -50,6 +50,12 @@
    "median": 8,
    "best": 44,
    "adjusted": 10.4
+  },
+  "REEL": {
+   "n": 0,
+   "median": null,
+   "best": null,
+   "adjusted": 14.0
   },
   "SAHNE": {
    "n": 1,
@@ -65,15 +71,16 @@
   }
  },
  "evening_weights": {
-  "BELGESEL": 0.104,
-  "DİĞER": 0.085,
-  "EŞLEŞTİRME": 0.126,
-  "FİLM": 0.138,
-  "KARŞILAŞTIRMA": 0.1,
-  "LİSTE": 0.112,
-  "OYUN": 0.09,
-  "SAHNE": 0.12,
-  "VERİ": 0.124
+  "BELGESEL": 0.094,
+  "DİĞER": 0.077,
+  "EŞLEŞTİRME": 0.113,
+  "FİLM": 0.124,
+  "KARŞILAŞTIRMA": 0.09,
+  "LİSTE": 0.101,
+  "OYUN": 0.081,
+  "REEL": 0.101,
+  "SAHNE": 0.108,
+  "VERİ": 0.112
  },
  "weekly_plan_20_00": {
   "FİLM": 1,
@@ -81,8 +88,8 @@
   "VERİ": 1,
   "SAHNE": 1,
   "LİSTE": 1,
-  "BELGESEL": 1,
-  "KARŞILAŞTIRMA": 1
+  "REEL": 1,
+  "BELGESEL": 1
  },
  "ranking": [
   "FİLM",
@@ -90,6 +97,7 @@
   "VERİ",
   "SAHNE",
   "LİSTE",
+  "REEL",
   "BELGESEL",
   "KARŞILAŞTIRMA",
   "OYUN",
@@ -99,7 +107,7 @@
   "REELS": {
    "n": 125,
    "median": 81,
-   "mean": 1531
+   "mean": 1529
   },
   "CAROUSEL_ALBUM": {
    "n": 75,
@@ -112,10 +120,10 @@
    "id": "gun1_liste",
    "format": "LİSTE",
    "slot": "20:00",
-   "likes": 930,
+   "likes": 929,
    "comments": 84,
-   "score": 1182,
-   "age_h": 1682,
+   "score": 1181,
+   "age_h": 1707,
    "mature": true
   },
   {
@@ -125,7 +133,7 @@
    "likes": 22,
    "comments": 2,
    "score": 28,
-   "age_h": 1658,
+   "age_h": 1684,
    "mature": true
   },
   {
@@ -135,7 +143,7 @@
    "likes": 10,
    "comments": 0,
    "score": 10,
-   "age_h": 1634,
+   "age_h": 1659,
    "mature": true
   },
   {
@@ -145,7 +153,7 @@
    "likes": 23,
    "comments": 7,
    "score": 44,
-   "age_h": 1610,
+   "age_h": 1636,
    "mature": true
   },
   {
@@ -155,7 +163,7 @@
    "likes": 51,
    "comments": 2,
    "score": 57,
-   "age_h": 1586,
+   "age_h": 1612,
    "mature": true
   },
   {
@@ -165,7 +173,7 @@
    "likes": 108,
    "comments": 29,
    "score": 195,
-   "age_h": 1563,
+   "age_h": 1589,
    "mature": true
   },
   {
@@ -175,7 +183,7 @@
    "likes": 21,
    "comments": 0,
    "score": 21,
-   "age_h": 1538,
+   "age_h": 1564,
    "mature": true
   },
   {
@@ -185,7 +193,7 @@
    "likes": 12,
    "comments": 2,
    "score": 18,
-   "age_h": 1520,
+   "age_h": 1546,
    "mature": true
   },
   {
@@ -195,7 +203,7 @@
    "likes": 23,
    "comments": 0,
    "score": 23,
-   "age_h": 1514,
+   "age_h": 1540,
    "mature": true
   },
   {
@@ -205,7 +213,7 @@
    "likes": 12,
    "comments": 1,
    "score": 15,
-   "age_h": 1496,
+   "age_h": 1522,
    "mature": true
   },
   {
@@ -215,7 +223,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 1490,
+   "age_h": 1516,
    "mature": true
   },
   {
@@ -225,7 +233,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 1472,
+   "age_h": 1498,
    "mature": true
   },
   {
@@ -235,7 +243,7 @@
    "likes": 8,
    "comments": 4,
    "score": 20,
-   "age_h": 1466,
+   "age_h": 1492,
    "mature": true
   },
   {
@@ -245,7 +253,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 1448,
+   "age_h": 1473,
    "mature": true
   },
   {
@@ -255,7 +263,7 @@
    "likes": 88,
    "comments": 12,
    "score": 124,
-   "age_h": 1442,
+   "age_h": 1468,
    "mature": true
   },
   {
@@ -265,7 +273,7 @@
    "likes": 9,
    "comments": 4,
    "score": 21,
-   "age_h": 1424,
+   "age_h": 1449,
    "mature": true
   },
   {
@@ -275,7 +283,7 @@
    "likes": 15,
    "comments": 0,
    "score": 15,
-   "age_h": 1418,
+   "age_h": 1444,
    "mature": true
   },
   {
@@ -285,7 +293,7 @@
    "likes": 11,
    "comments": 0,
    "score": 11,
-   "age_h": 1400,
+   "age_h": 1426,
    "mature": true
   },
   {
@@ -295,7 +303,7 @@
    "likes": 19,
    "comments": 0,
    "score": 19,
-   "age_h": 1394,
+   "age_h": 1420,
    "mature": true
   },
   {
@@ -305,7 +313,7 @@
    "likes": 2,
    "comments": 0,
    "score": 2,
-   "age_h": 1376,
+   "age_h": 1402,
    "mature": true
   },
   {
@@ -315,7 +323,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 1370,
+   "age_h": 1396,
    "mature": true
   },
   {
@@ -325,7 +333,7 @@
    "likes": 4,
    "comments": 0,
    "score": 4,
-   "age_h": 1350,
+   "age_h": 1376,
    "mature": true
   },
   {
@@ -335,7 +343,7 @@
    "likes": 6,
    "comments": 0,
    "score": 6,
-   "age_h": 1346,
+   "age_h": 1372,
    "mature": true
   },
   {
@@ -345,7 +353,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 1328,
+   "age_h": 1354,
    "mature": true
   },
   {
@@ -355,7 +363,7 @@
    "likes": 7,
    "comments": 0,
    "score": 7,
-   "age_h": 1322,
+   "age_h": 1348,
    "mature": true
   },
   {
@@ -365,7 +373,7 @@
    "likes": 18,
    "comments": 0,
    "score": 18,
-   "age_h": 1298,
+   "age_h": 1324,
    "mature": true
   },
   {
@@ -375,7 +383,7 @@
    "likes": 10,
    "comments": 2,
    "score": 16,
-   "age_h": 1274,
+   "age_h": 1300,
    "mature": true
   },
   {
@@ -385,7 +393,7 @@
    "likes": 11,
    "comments": 0,
    "score": 11,
-   "age_h": 1250,
+   "age_h": 1276,
    "mature": true
   },
   {
@@ -395,7 +403,7 @@
    "likes": 24,
    "comments": 6,
    "score": 42,
-   "age_h": 1226,
+   "age_h": 1252,
    "mature": true
   },
   {
@@ -405,7 +413,7 @@
    "likes": 19,
    "comments": 0,
    "score": 19,
-   "age_h": 1202,
+   "age_h": 1228,
    "mature": true
   },
   {
@@ -413,9 +421,9 @@
    "format": "LİSTE",
    "slot": "18:00",
    "likes": 274,
-   "comments": 26,
-   "score": 352,
-   "age_h": 1156,
+   "comments": 25,
+   "score": 349,
+   "age_h": 1182,
    "mature": true
   },
   {
@@ -425,7 +433,7 @@
    "likes": 22,
    "comments": 1,
    "score": 25,
-   "age_h": 1108,
+   "age_h": 1134,
    "mature": true
   },
   {
@@ -435,7 +443,7 @@
    "likes": 20,
    "comments": 0,
    "score": 20,
-   "age_h": 1084,
+   "age_h": 1110,
    "mature": true
   },
   {
@@ -445,7 +453,7 @@
    "likes": 6,
    "comments": 0,
    "score": 6,
-   "age_h": 1060,
+   "age_h": 1086,
    "mature": true
   },
   {
@@ -455,7 +463,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 1036,
+   "age_h": 1062,
    "mature": true
   },
   {
@@ -465,7 +473,7 @@
    "likes": 14,
    "comments": 0,
    "score": 14,
-   "age_h": 1012,
+   "age_h": 1038,
    "mature": true
   },
   {
@@ -475,7 +483,7 @@
    "likes": 37,
    "comments": 2,
    "score": 43,
-   "age_h": 988,
+   "age_h": 1014,
    "mature": true
   },
   {
@@ -485,7 +493,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 969,
+   "age_h": 995,
    "mature": true
   },
   {
@@ -495,7 +503,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 964,
+   "age_h": 990,
    "mature": true
   },
   {
@@ -505,7 +513,7 @@
    "likes": 20,
    "comments": 1,
    "score": 23,
-   "age_h": 940,
+   "age_h": 966,
    "mature": true
   },
   {
@@ -515,7 +523,7 @@
    "likes": 7,
    "comments": 0,
    "score": 7,
-   "age_h": 921,
+   "age_h": 947,
    "mature": true
   },
   {
@@ -525,7 +533,7 @@
    "likes": 11,
    "comments": 1,
    "score": 14,
-   "age_h": 916,
+   "age_h": 942,
    "mature": true
   },
   {
@@ -535,7 +543,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 892,
+   "age_h": 918,
    "mature": true
   },
   {
@@ -545,7 +553,7 @@
    "likes": 6,
    "comments": 0,
    "score": 6,
-   "age_h": 873,
+   "age_h": 899,
    "mature": true
   },
   {
@@ -555,7 +563,7 @@
    "likes": 7,
    "comments": 0,
    "score": 7,
-   "age_h": 868,
+   "age_h": 894,
    "mature": true
   },
   {
@@ -565,7 +573,7 @@
    "likes": 8,
    "comments": 2,
    "score": 14,
-   "age_h": 844,
+   "age_h": 870,
    "mature": true
   },
   {
@@ -575,7 +583,7 @@
    "likes": 8,
    "comments": 1,
    "score": 11,
-   "age_h": 796,
+   "age_h": 822,
    "mature": true
   },
   {
@@ -585,7 +593,7 @@
    "likes": 8,
    "comments": 0,
    "score": 8,
-   "age_h": 748,
+   "age_h": 774,
    "mature": true
   },
   {
@@ -595,7 +603,7 @@
    "likes": 13,
    "comments": 0,
    "score": 13,
-   "age_h": 700,
+   "age_h": 726,
    "mature": true
   },
   {
@@ -605,7 +613,7 @@
    "likes": 35,
    "comments": 0,
    "score": 35,
-   "age_h": 652,
+   "age_h": 678,
    "mature": true
   },
   {
@@ -615,7 +623,7 @@
    "likes": 18,
    "comments": 0,
    "score": 18,
-   "age_h": 604,
+   "age_h": 630,
    "mature": true
   },
   {
@@ -625,7 +633,7 @@
    "likes": 5,
    "comments": 0,
    "score": 5,
-   "age_h": 556,
+   "age_h": 582,
    "mature": true
   },
   {
@@ -635,7 +643,7 @@
    "likes": 10,
    "comments": 0,
    "score": 10,
-   "age_h": 508,
+   "age_h": 534,
    "mature": true
   },
   {
@@ -645,7 +653,7 @@
    "likes": 12,
    "comments": 0,
    "score": 12,
-   "age_h": 460,
+   "age_h": 486,
    "mature": true
   },
   {
@@ -655,7 +663,7 @@
    "likes": 9,
    "comments": 1,
    "score": 12,
-   "age_h": 412,
+   "age_h": 438,
    "mature": true
   },
   {
@@ -665,15 +673,25 @@
    "likes": 27,
    "comments": 0,
    "score": 27,
-   "age_h": 364,
+   "age_h": 390,
    "mature": true
+  },
+  {
+   "id": "2026-12-11_reels_the-furious",
+   "format": "REEL",
+   "slot": "18:00",
+   "likes": 0,
+   "comments": 0,
+   "score": 0,
+   "age_h": 6,
+   "mature": false
   }
  ],
  "top_all": [
   {
    "date": "2026-04-27",
    "type": "REELS",
-   "likes": 58383,
+   "likes": 58363,
    "comments": 163,
    "caption": "Four Lions",
    "permalink": "https://www.instagram.com/reel/DXoUsCyMfXm/"
@@ -681,7 +699,7 @@
   {
    "date": "2026-04-06",
    "type": "REELS",
-   "likes": 37444,
+   "likes": 37435,
    "comments": 162,
    "caption": "Shrek the Third (2007), taht meselesi yüzünden istemediği bir sorumluluğun eşiğine gelen bir karakterin, kendi",
    "permalink": "https://www.instagram.com/reel/DWyNvIpDP-z/"
@@ -689,7 +707,7 @@
   {
    "date": "2026-04-03",
    "type": "REELS",
-   "likes": 24424,
+   "likes": 24420,
    "comments": 115,
    "caption": "Fantastic Mr. Fox (2009), sakin bir aile hayatı kurmaya çalışırken eski içgüdülerinden vazgeçemeyen bir tilkin",
    "permalink": "https://www.instagram.com/reel/DWqebDiDLC3/"
@@ -697,7 +715,7 @@
   {
    "date": "2026-06-13",
    "type": "REELS",
-   "likes": 14236,
+   "likes": 14233,
    "comments": 95,
    "caption": "964 Pinocchio (1991), hafızası silinmiş ve sokağa terk edilmiş bir sibernetik insanın, kim olduğunu anlamaya ç",
    "permalink": "https://www.instagram.com/reel/DZhX_PYs05V/"
@@ -729,7 +747,7 @@
   {
    "date": "2026-06-29",
    "type": "REELS",
-   "likes": 3798,
+   "likes": 3797,
    "comments": 26,
    "caption": "Bir Koyun Polisiyesi (2026), sessiz ve huzurlu bir köyde yaşayan koyunların, çobanlarının esrarengiz şekilde o",
    "permalink": "https://www.instagram.com/reel/DaKhUprM6Rw/"
@@ -737,7 +755,7 @@
   {
    "date": "2026-05-08",
    "type": "REELS",
-   "likes": 3012,
+   "likes": 3013,
    "comments": 33,
    "caption": "Yeti (2026), Himalayalar’da kaybolan bir ekibi aramak için dağa çıkan insanların yaşadığı korku dolu olayları ",
    "permalink": "https://www.instagram.com/reel/DYFHzdjM7XY/"
@@ -801,7 +819,7 @@
   {
    "date": "2026-10-01",
    "type": "FEED",
-   "likes": 930,
+   "likes": 929,
    "comments": 84,
    "caption": "Sonunu kimseye anlatamayacağın 5 film. Hepsinin ortak noktası şu: izlerken her şeyi anladığını düşünüyorsun, b",
    "permalink": "https://www.instagram.com/p/Dd9boxgnPJs/"
@@ -834,14 +852,14 @@
  "top_carousels": [
   {
    "date": "2026-10-01",
-   "likes": 930,
+   "likes": 929,
    "comments": 84,
    "caption": "Sonunu kimseye anlatamayacağın 5 film. Hepsinin ortak noktası şu: izlerken her şeyi anladığını düşünüyorsun, b"
   },
   {
    "date": "2026-10-23",
    "likes": 274,
-   "comments": 26,
+   "comments": 25,
    "caption": "İzledikten sonra günlerce peşini bırakmayan 5 film. Hepsinin ortak noktası: bitince ekranı kapatıyorsun ama ak"
   },
   {
