@@ -814,6 +814,18 @@
       "tiktok_manual": true
     },
     {
+      "id": "2026-12-13_reels_your-mother",
+      "folder": "posts/2026-12-13_reels_your-mother",
+      "publish_at": "2026-12-13T18:00",
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "planned",
+      "kind": "reels",
+      "tiktok_manual": true
+    },
+    {
       "id": "2026-12-14_doomsday_izleme-odevi",
       "folder": "posts/2026-12-14_doomsday_izleme-odevi",
       "publish_at": "2026-12-14T18:00",
