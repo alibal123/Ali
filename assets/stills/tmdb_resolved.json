@@ -91,5 +91,29 @@
  },
  "vz_kanli": {
   "error": "HTTP Error 429: Too Many Requests"
+ },
+ "md_endgame": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "md_thunderbolts": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "md_ff": {
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ "md_bnw": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "md_wakanda": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "md_x2": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "md_shangchi": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "md_doomsday": {
+  "error": "HTTP Error 403: Forbidden"
  }
 }
