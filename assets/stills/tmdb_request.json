@@ -145,5 +145,41 @@
   "q": "Goody Goody",
   "year": 2026,
   "n": 2
+ },
+ "md_endgame": {
+  "id": 299534,
+  "n": 4
+ },
+ "md_thunderbolts": {
+  "q": "Thunderbolts*",
+  "year": 2025,
+  "n": 4
+ },
+ "md_ff": {
+  "q": "The Fantastic Four: First Steps",
+  "year": 2025,
+  "n": 4
+ },
+ "md_bnw": {
+  "q": "Captain America: Brave New World",
+  "year": 2025,
+  "n": 4
+ },
+ "md_wakanda": {
+  "id": 505642,
+  "n": 4
+ },
+ "md_x2": {
+  "id": 36658,
+  "n": 4
+ },
+ "md_shangchi": {
+  "id": 566525,
+  "n": 3
+ },
+ "md_doomsday": {
+  "q": "Avengers: Doomsday",
+  "year": 2026,
+  "n": 8
  }
 }
