@@ -202,8 +202,8 @@ def p2_team(f, i, t, total):
     n_ppl = len(t["people"])
     big = n_ppl <= 4
     cols = 1 if big else 2
-    fs = 54 if big else 34
-    ppl = "".join(f"""<div style="padding:{26 if big else 17}px 0;border-top:1px solid {t['acc']}55;break-inside:avoid">
+    fs = 50 if big else 34
+    ppl = "".join(f"""<div style="padding:{18 if big else 17}px 0;border-top:1px solid {t['acc']}55;break-inside:avoid">
   <div style="font:700 {fs}px/1.1 Inter;color:#fff">{EN(a)}</div>
   <div class="osw" style="font-size:{24 if big else 19}px;color:{t['acc']};margin-top:8px">{EN(c)}</div></div>""" for a, c in t["people"])
     strip_h = 300 if not f.tt else 360
