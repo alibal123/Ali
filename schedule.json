@@ -788,6 +788,30 @@
         "instagram": "17916585528603611"
       },
       "published_at": "2026-11-25T18:00+03:00"
+    },
+    {
+      "id": "2026-12-14_doomsday_izleme-odevi",
+      "folder": "posts/2026-12-14_doomsday_izleme-odevi",
+      "publish_at": "2026-12-14T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
+    },
+    {
+      "id": "2026-12-16_doomsday_kadro-haritasi",
+      "folder": "posts/2026-12-16_doomsday_kadro-haritasi",
+      "publish_at": "2026-12-16T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
     }
   ]
 }
