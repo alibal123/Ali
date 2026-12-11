@@ -186,7 +186,7 @@ def p2_cover(f):
 
 def p2_villain(f, total):
     return page(f, f"""
-<div class="bg" style="background-image:url({DOOM(5)});background-position:38% 35%;filter:brightness(.9) saturate(.9)"></div>
+<div class="bg" style="background-image:url({DOOM(4)});background-position:62% 50%;filter:brightness(1.05) saturate(1.1);transform:scale(1.25);transform-origin:62% 62%"></div>
 <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(2,8,4,.97) 0%,rgba(2,8,4,.88) 40%,rgba(2,8,4,0) 68%)"></div>
 <div class="abs osw" style="left:64px;top:{f.top + 10}px;font-size:22px;color:#7dff9a">Kötü adam</div>
 <div class="abs" style="left:60px;top:{f.top + 70}px;font:400 150px/.88 Anton;color:#fff;text-transform:uppercase">Doctor<br>Doom</div>
