@@ -794,36 +794,36 @@
       "folder": "posts/2026-12-11_reels_the-furious",
       "publish_at": "2026-12-11T18:00",
       "platforms": [
-        "instagram",
-        "youtube"
+        "instagram"
       ],
       "status": "planned",
       "kind": "reels",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı"
     },
     {
       "id": "2026-12-12_reels_black-box",
       "folder": "posts/2026-12-12_reels_black-box",
       "publish_at": "2026-12-12T18:00",
       "platforms": [
-        "instagram",
-        "youtube"
+        "instagram"
       ],
       "status": "planned",
       "kind": "reels",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı"
     },
     {
       "id": "2026-12-13_reels_your-mother",
       "folder": "posts/2026-12-13_reels_your-mother",
       "publish_at": "2026-12-13T18:00",
       "platforms": [
-        "instagram",
-        "youtube"
+        "instagram"
       ],
       "status": "planned",
       "kind": "reels",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı"
     },
     {
       "id": "2026-12-14_doomsday_izleme-odevi",
