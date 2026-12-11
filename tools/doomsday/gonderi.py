@@ -1,5 +1,5 @@
 """Avengers: Doomsday haftası — 2 karusel (14 ve 16 Aralık 2026).
-Kullanım: python3 tools/doomsday/gonderi.py            -> Instagram 1080x1350 + TikTok 1080x1920 (posts/<id>/tiktok/)
+Kullanım: python3 tools/doomsday/gonderi.py   -> Instagram 1080x1350 + TikTok 1080x1920 (posts/<id>/tiktok/, güvenli alana yerleştirilmiş)
 Kareler: assets/stills/w_doomsday_*.jpg, karakter kesitleri assets/cutouts/doomsday/*.jpg
 Bilgiler iki kaynakla doğrulandı (Disney+, Wikipedia, Boxoffice Pro, Milli Gazete, Sacnilk). Spoiler yok."""
 import os, sys
@@ -54,7 +54,7 @@ FILMS = [
          why="Doomsday'de kahramanlar üç ayrı evrenden geliyor. Bunlardan biri Fantastic Four'un evreni. Onlarla tanışmadan girme."),
     dict(t="Captain America: Brave New World", y="2025 · Julius Onah", hero="sam", acc="#ff4a4a", bg="#1d0709",
          who=["Captain America · Anthony Mackie"],
-         why="Kalkan artık Sam Wilson'da. Anthony Mackie, Doomsday'e Captain America olarak giriyor."),
+         why="Kalkan artık Sam Wilson'da. Brave New World, onun Captain America olarak ilk filmi. Anthony Mackie, Doomsday'e de bu rolle giriyor."),
     dict(t="Black Panther: Wakanda Forever", y="2022 · Ryan Coogler", hero="shuri", acc="#b98cff", bg="#130b22",
          who=["Shuri · Letitia Wright", "M'Baku · Winston Duke", "Namor · Tenoch Huerta Mejía"],
          why="Shuri, M'Baku, Namor ve Namora. Wakanda'nın ve Talokan'ın yüzleri Doomsday'de de var."),
@@ -160,10 +160,12 @@ TEAMS = [
                  ("Winston Duke", "M'Baku"), ("Tenoch Huerta Mejía", "Namor"), ("Florence Pugh", "Yelena"),
                  ("Sebastian Stan", "Bucky"), ("David Harbour", "Red Guardian"), ("Hannah John-Kamen", "Ghost")]),
     dict(no="2", name="Fantastic Four", short="Kendi evrenlerinden geliyorlar", acc="#5ec8ff", bg="#03121c",
+         note="Reed, Sue, Johnny ve Ben, Avengers'ın dünyasından değil, kendi evrenlerinden geliyor. Doomsday'deki üç evrenden biri onların.",
          crops=["reed"],
          people=[("Pedro Pascal", "Reed Richards"), ("Vanessa Kirby", "Sue Storm"),
                  ("Joseph Quinn", "Johnny Storm"), ("Ebon Moss-Bachrach", "Ben Grimm")]),
     dict(no="3", name="X-Men", short="Yıllar sonra aynı kadro", acc="#ffcf3a", bg="#141002",
+         note="Kadronun çoğu, 2000'lerin X-Men filmlerindeki rolüne geri dönüyor.",
          crops=["xavier", "cyclops"],
          people=[("Patrick Stewart", "Charles Xavier"), ("Ian McKellen", "Magneto"), ("James Marsden", "Cyclops"),
                  ("Rebecca Romijn", "Mystique"), ("Alan Cumming", "Nightcrawler"), ("Kelsey Grammer", "Beast"),
@@ -184,7 +186,7 @@ def p2_cover(f):
 
 def p2_villain(f, total):
     return page(f, f"""
-<div class="bg" style="background-image:url({DOOM(5)});background-position:24% 40%;filter:brightness(.85) saturate(.9)"></div>
+<div class="bg" style="background-image:url({DOOM(5)});background-position:24% 40%;filter:brightness(.85) saturate(.9);transform:scaleX(-1) scale(1.18);transform-origin:70% 35%"></div>
 <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(2,8,4,.97) 0%,rgba(2,8,4,.85) 42%,rgba(2,8,4,0) 75%)"></div>
 <div class="abs osw" style="left:64px;top:{f.top + 10}px;font-size:22px;color:#7dff9a">Kötü adam</div>
 <div class="abs" style="left:60px;top:{f.top + 70}px;font:400 150px/.88 Anton;color:#fff;text-transform:uppercase">Doctor<br>Doom</div>
@@ -215,7 +217,10 @@ def p2_team(f, i, t, total):
   <div class="osw" style="font-size:22px;color:{t['acc']}">Evren {t['no']} · {t['short']}</div>
   <div style="font:400 {64 if len(t['name']) > 20 else 84}px/1 Anton;color:#fff;text-transform:uppercase;margin-top:10px">{EN(t['name'])}</div>
 </div>
-<div class="abs" style="left:64px;right:{f.right}px;top:{strip_h + 190}px;column-count:{cols};column-gap:48px">{ppl}</div>
+<div class="abs" style="left:64px;right:{f.right}px;top:{strip_h + 190}px">
+  <div style="column-count:{cols};column-gap:48px">{ppl}</div>
+  <div style="font:500 34px/1.42 Inter;color:#e9e9e9;margin-top:50px;padding-top:30px;border-top:4px solid {t['acc']}">{t.get('note', '')}</div>
+</div>
 {pager(f, i + 3, total, "#fff", "bl")}{logo(f, "white", "br", 58)}
 """, t["bg"])
 
@@ -275,6 +280,24 @@ Yeni listelerle buradayız. Takipte kal."""
 POSTS = [("2026-12-14_doomsday_izleme-odevi", post1, CAP1), ("2026-12-16_doomsday_kadro-haritasi", post2, CAP2)]
 
 
+def tiktok_frame(src, dst):
+    """1080x1350 slaytı 1080x1920 TikTok karesine koyar: üstte durum çubuğu, altta açıklama ve sağda düğmeler
+    için boşluk bırakır; boşlukları slaytın bulanık, koyulaştırılmış hâli doldurur."""
+    from PIL import Image, ImageFilter, ImageEnhance
+    im = Image.open(src).convert("RGB")
+    bg = im.resize((1536, 1920), Image.LANCZOS).crop((228, 0, 1308, 1920)).filter(ImageFilter.GaussianBlur(40))
+    bg = ImageEnhance.Brightness(bg).enhance(0.45)
+    w, h = 960, 1200
+    fg = im.resize((w, h), Image.LANCZOS)
+    sh = Image.new("RGBA", (w + 80, h + 80), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 150))
+    sh.paste(shadow, (40, 40)); sh = sh.filter(ImageFilter.GaussianBlur(24))
+    x, y = 26, 160
+    bg.paste(sh, (x - 40, y - 20), sh)
+    bg.paste(fg, (x, y))
+    bg.save(dst, quality=93)
+
+
 def run(sel=None):
     with sync_playwright() as p:
         b = p.chromium.launch()
@@ -282,22 +305,25 @@ def run(sel=None):
         for pid, fn, cap in POSTS:
             if sel and pid not in sel:
                 continue
-            for tt in (False, True):
-                f = Fmt(tt)
-                out = os.path.join(REPO, "posts", pid, "tiktok" if tt else "")
-                os.makedirs(out, exist_ok=True)
-                for x in os.listdir(out):
+            f = Fmt(False)
+            out = os.path.join(REPO, "posts", pid)
+            tt = os.path.join(out, "tiktok")
+            os.makedirs(tt, exist_ok=True)
+            for d in (out, tt):
+                for x in os.listdir(d):
                     if x.endswith(".jpg"):
-                        os.remove(os.path.join(out, x))
-                pg = b.new_page(viewport={"width": 1080, "height": f.H})
-                for k, html in enumerate(fn(f), 1):
-                    open(tmp, "w").write(html)
-                    pg.goto("file://" + tmp, wait_until="load")
-                    pg.evaluate("document.fonts.ready")
-                    pg.wait_for_timeout(400)
-                    pg.screenshot(path=os.path.join(out, f"{k:02d}.jpg"), type="jpeg", quality=93)
-                pg.close()
-            open(os.path.join(REPO, "posts", pid, "caption.txt"), "w").write(cap + "\n")
+                        os.remove(os.path.join(d, x))
+            pg = b.new_page(viewport={"width": 1080, "height": f.H})
+            for k, html in enumerate(fn(f), 1):
+                open(tmp, "w").write(html)
+                pg.goto("file://" + tmp, wait_until="load")
+                pg.evaluate("document.fonts.ready")
+                pg.wait_for_timeout(400)
+                jpg = os.path.join(out, f"{k:02d}.jpg")
+                pg.screenshot(path=jpg, type="jpeg", quality=93)
+                tiktok_frame(jpg, os.path.join(tt, f"{k:02d}.jpg"))
+            pg.close()
+            open(os.path.join(out, "caption.txt"), "w").write(cap + "\n")
             print(pid)
         b.close()
         os.remove(tmp)
