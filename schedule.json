@@ -790,6 +790,30 @@
       "published_at": "2026-11-25T18:00+03:00"
     },
     {
+      "id": "2026-12-11_reels_the-furious",
+      "folder": "posts/2026-12-11_reels_the-furious",
+      "publish_at": "2026-12-11T18:00",
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "planned",
+      "kind": "reels",
+      "tiktok_manual": true
+    },
+    {
+      "id": "2026-12-12_reels_black-box",
+      "folder": "posts/2026-12-12_reels_black-box",
+      "publish_at": "2026-12-12T18:00",
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "planned",
+      "kind": "reels",
+      "tiktok_manual": true
+    },
+    {
       "id": "2026-12-14_doomsday_izleme-odevi",
       "folder": "posts/2026-12-14_doomsday_izleme-odevi",
       "publish_at": "2026-12-14T18:00",
