@@ -812,10 +812,14 @@
       "platforms": [
         "instagram"
       ],
-      "status": "planned",
+      "status": "published",
       "kind": "reels",
       "tiktok_manual": true,
-      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı"
+      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı",
+      "results": {
+        "instagram": "18148663390617140"
+      },
+      "published_at": "2026-12-12T20:25+03:00"
     },
     {
       "id": "2026-12-13_reels_your-mother",
