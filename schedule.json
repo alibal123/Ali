@@ -828,10 +828,14 @@
       "platforms": [
         "instagram"
       ],
-      "status": "planned",
+      "status": "published",
       "kind": "reels",
       "tiktok_manual": true,
-      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı"
+      "youtube_note": "YouTube Shorts Studio üzerinden 18:00 için planlandı",
+      "results": {
+        "instagram": "18137050639847107"
+      },
+      "published_at": "2026-12-14T00:11+03:00"
     },
     {
       "id": "2026-12-14_doomsday_izleme-odevi",
