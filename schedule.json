@@ -868,6 +868,30 @@
         "instagram": "18365274553222128"
       },
       "published_at": "2026-12-16T18:00+03:00"
+    },
+    {
+      "id": "2026-12-21_liste_sonunu-anlatma",
+      "folder": "posts/2026-12-21_liste_sonunu-anlatma",
+      "publish_at": "2026-12-21T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
+    },
+    {
+      "id": "2026-12-23_liste_turk-sinemasi",
+      "folder": "posts/2026-12-23_liste_turk-sinemasi",
+      "publish_at": "2026-12-23T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
     }
   ]
 }
