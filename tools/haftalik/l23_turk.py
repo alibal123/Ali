@@ -4,7 +4,7 @@ from pro import *
 ID = "2026-12-23_liste_turk-sinemasi"
 CRM, INK, TER = "#f1e7d4", "#231c15", "#b8432a"
 TH = theme(CRM, INK, TER, on_acc="#fff", head="abril", logo_light="black", acc_logo="white")
-LOGO = dict(pos="tr", w=92, on_light="yellow", on_dark="yellow", mx=60, my=56)
+LOGO = dict(pos="tl", w=92, on_light="yellow", on_dark="yellow", mx=60, my=56)
 
 CAPTION = """Bal (2010), Bir Zamanlar Anadolu'da (2011), Sivas (2014), Mustang (2015) ve Kurak Günler (2022). Berlin'den Cannes'a, Venedik'ten Oscar'a uzanan bu beş film, dünyada konuşulurken bizde çoğu kişinin listesinde hâlâ bekliyor.
 
@@ -17,12 +17,12 @@ Sen bunlardan hangisini izledin?
 Pazartesi 18:00'de yeni liste geliyor."""
 
 FILMS = [
-    ("Bal", "BERLİN 2010", "d23_bal_1", (0, 0.05, 1, 0.95), [
+    ("Bal", "BERLİN 2010", "d23_bal_1", (0, 0, 1, 0.82), [
         ("Yönetmen", "Semih Kaplanoğlu", 74), ("Ödül", "Berlin Film Festivali, Altın Ayı", 74),
         ("Konu", "Ormanda arıcılık yapan babası bir gün geri dönmeyince küçük Yusuf, onu bulmak için ağaçların arasına dalar.", 176)]),
     ("Bir Zamanlar<br>Anadolu'da", "CANNES 2011", "d23_anadolu_2", (0, 0, 1, 1), [
         ("Yönetmen", "Nuri Bilge Ceylan", 74), ("Ödül", "Cannes, Jüri Büyük Ödülü", 74),
-        ("Konu", "Bir komiser, bir savcı ve bir doktor, bir gece boyunca bozkırda bir suçun izini sürer. Arama, herkesin kendi hayatına baktığı bir yolculuğa dönüşür.", 176)]),
+        ("Konu", "Bir komiser, bir savcı ve bir doktor bir gece boyunca bozkırda bir suçun izini sürer. Arama, uzun bir yüzleşmeye dönüşür.", 176)]),
     ("Sivas", "VENEDİK 2014", "d23_sivas_1", (0, 0, 1, 1), [
         ("Yönetmen", "Kaan Müjdeci", 74), ("Ödül", "Venedik, Jüri Özel Ödülü", 74),
         ("Konu", "Okul oyununda istediği rolü alamayan 11 yaşındaki Aslan, yolda bulduğu bir Kangal'ı sahiplenir ve adını Sivas koyar.", 176)]),
