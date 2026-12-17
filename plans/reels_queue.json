@@ -1,0 +1,56 @@
+{
+  "not": "Reels sırası. Kaynak: Mac ~/Downloads/FİLMLER/. Mac bağlıyken sıradaki ilk 'mac_bekliyor' kaydı make_reel.py ile üret, posts/<id>/ altına koy, schedule.json'a reels kaydı ekle (platforms [instagram], tiktok_manual true, youtube_note), TikTok Studio ve YouTube Studio Shorts'ta 18:00'e planla, durumu 'hazir' yap. Film Mac'te yoksa aynı türden (kült/tuhaf/animasyon/Türk/arthouse) Mac'teki başka bir filmle değiştir. Sahne: şiddet, kan, çıplaklık ve spoiler yok; 18-28 sn; gerçek film görüntüsü, slayt gösterisi değil.",
+  "guncelleme": "2026-12-17",
+  "sira": [
+    {
+      "gun": "2026-12-18 Cuma",
+      "id": "2026-12-18_reels_four-lions",
+      "film": "Four Lions",
+      "yil": 2010,
+      "durum": "mac_bekliyor",
+      "sahne": "Grubun kamp ve plan toplantısı sahnelerinden biri: karakterlerin birbirini yanlış anladığı diyalog anı. Patlama ve silah görünen sahneleri alma.",
+      "kanca": "Güldüğüne|pişman olacaksın",
+      "aciklama": "Four Lions (2010)\n\nChris Morris'in tek uzun metrajı. Dört beceriksiz adam büyük bir plan yapıyor, ama planın kendisi kadar korkutucu olan şey ne kadar sıradan insanlar olmaları.\n\nBu yüzden film izlerken kahkahan bir noktada boğazında düğümleniyor. Britanya'da yıllarca tartışıldı, hâlâ az bilinen bir kült.\n\nSen hiç gülerken rahatsız olduğun bir film izledin mi?"
+    },
+    {
+      "gun": "2026-12-19 Cumartesi",
+      "id": "2026-12-19_reels_im-still-here",
+      "film": "Ainda Estou Aqui (I'm Still Here)",
+      "yil": 2024,
+      "durum": "mac_bekliyor",
+      "sahne": "Ailenin sahilde ya da evde birlikte olduğu sıcak bir an (filmin ilk yarısı). Sorgu ve gözaltı sahnelerini alma.",
+      "kanca": "Oscar'ı aldı,|kimse konuşmadı",
+      "aciklama": "Ainda Estou Aqui (2024)\n\nWalter Salles'in filmi Brezilya'ya ilk En İyi Uluslararası Film Oscar'ını getirdi. Fernanda Torres'in oyunu ise bir aileyi tek bir yüzden anlatıyor.\n\nBüyük olayları değil, evin içinde kalan boşluğu gösteriyor. O yüzden bittikten sonra da peşini bırakmıyor.\n\nSeni en son hangi film günlerce düşündürdü?"
+    },
+    {
+      "gun": "2026-12-20 Pazar",
+      "id": "2026-12-20_reels_black-box-devam",
+      "film": "Mac FİLMLER'den seç",
+      "yil": null,
+      "durum": "mac_bekliyor",
+      "sahne": "Son 1 haftada globalde en çok konuşulan, Mac'te bulunan kült/tuhaf bir film. Seçerken Letterboxd ve TMDB 'trending week' listesine bak.",
+      "kanca": "İki satır, satır başına en çok 20 karakter",
+      "aciklama": "Film (yıl) ile başla, 2-3 paragraf, tek soru ile bitir, hashtag yok."
+    },
+    {
+      "gun": "2026-12-22 Salı",
+      "id": "2026-12-22_reels_secim",
+      "film": "Mac FİLMLER'den seç (animasyon ya da Türk filmi)",
+      "yil": null,
+      "durum": "mac_bekliyor",
+      "sahne": "Animasyon ya da Türk filmi; 23 Aralık Türk sineması karuselinden farklı bir film olsun.",
+      "kanca": "İki satır, satır başına en çok 20 karakter",
+      "aciklama": "Film (yıl) ile başla, 2-3 paragraf, tek soru ile bitir, hashtag yok."
+    },
+    {
+      "gun": "2026-12-24 Perşembe",
+      "id": "2026-12-24_reels_secim",
+      "film": "Mac FİLMLER'den seç (yılbaşı haftası: sıcak/tuhaf bir kült film)",
+      "yil": null,
+      "durum": "mac_bekliyor",
+      "sahne": "Kış ya da yılbaşı atmosferli, şiddetsiz bir an.",
+      "kanca": "İki satır, satır başına en çok 20 karakter",
+      "aciklama": "Film (yıl) ile başla, 2-3 paragraf, tek soru ile bitir, hashtag yok."
+    }
+  ]
+}
