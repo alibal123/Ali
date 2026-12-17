@@ -1,5 +1,5 @@
 {
-  "not": "Reels sırası. Kaynak: Mac ~/Downloads/FİLMLER/. Mac bağlıyken sıradaki ilk 'mac_bekliyor' kaydı make_reel.py ile üret, posts/<id>/ altına koy, schedule.json'a reels kaydı ekle (platforms [instagram], tiktok_manual true, youtube_note), TikTok Studio ve YouTube Studio Shorts'ta 18:00'e planla, durumu 'hazir' yap. Film Mac'te yoksa aynı türden (kült/tuhaf/animasyon/Türk/arthouse) Mac'teki başka bir filmle değiştir. Sahne: şiddet, kan, çıplaklık ve spoiler yok; 18-28 sn; gerçek film görüntüsü, slayt gösterisi değil.",
+  "not": "Reels sırası. Kaynak: Mac ~/Downloads/FİLMLER/. Mac bağlıyken sıradaki ilk 'mac_bekliyor' kaydı make_reel.py ile üret, posts/<id>/ altına koy, schedule.json'a reels kaydı ekle (platforms [instagram], tiktok_manual true, youtube_note), TikTok Studio ve YouTube Studio Shorts'ta 13:00'e planla (schedule.json publish_at THH 13:00), durumu 'hazir' yap. Film Mac'te yoksa aynı türden (kült/tuhaf/animasyon/Türk/arthouse) Mac'teki başka bir filmle değiştir. Sahne: şiddet, kan, çıplaklık ve spoiler yok; 18-28 sn; gerçek film görüntüsü, slayt gösterisi değil.",
   "guncelleme": "2026-12-17",
   "sira": [
     {

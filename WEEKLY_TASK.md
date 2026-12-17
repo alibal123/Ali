@@ -7,7 +7,7 @@ Ali tamamen otomatik istiyor: onay bekleme, hazırla, zamanla. Sonunda önizleme
 Son durum (17 Aralık 2026): 11–16 Aralık arasında 3 Reels ve 2 Doomsday karuseli çıktı. 17 Aralık'tan sonrası bu dosyadaki yeni düzene göre ilerler.
 
 ## GÜNCEL DÜZEN (Ali'nin 11 Aralık kuralı, 17 Aralık'ta işlendi): bu bölüm aşağıdakilerin hepsinin üstündedir
-Ali'nin kuralı: haftada 2 karusel, pazartesi ve çarşamba 18:00. Diğer günler son haftada dünyada en çok etkileşim alan filmler ve gönderiler üzerinden ilerler. Her gönderi TikTok için de hazırlanır; videolar YouTube Shorts ve TikTok biçimine uyarlanır.
+Ali'nin kuralı: haftada 2 karusel. 17 Aralık'ta Ali gün ve saatleri tamamen bize bıraktı ("derecefilm için de hepsini sen belirle ve otomatik olsun"); aşağıdaki takvim verilere göre seçildi. Diğer günler son haftada dünyada en çok etkileşim alan filmler ve gönderiler üzerinden ilerler. Her gönderi TikTok için de hazırlanır; videolar YouTube Shorts ve TikTok biçimine uyarlanır.
 
 **Neden (17 Aralık analizi, son 200 gönderi):**
 - Reels medyan puanı 72,5, karusel 14,5. Hesabın en çok tutan 10 gönderisinin hepsi Reels: Four Lions, Shrek the Third, Fantastic Mr. Fox, 964 Pinocchio, Duvara Karşı, Narın Rengi, İstanbul Hatırası, Bir Koyun Polisiyesi, Yeti, They Will Kill You.
@@ -15,9 +15,14 @@ Ali'nin kuralı: haftada 2 karusel, pazartesi ve çarşamba 18:00. Diğer günle
 - Aralık'taki yeni vizyon aksiyon Reels'leri (The Furious 0, Black Box 6, Your Mother 9) ve Doomsday karuselleri (5 ve 3) tutmadı. Gişe filmi değil, **kült, tuhaf, animasyon, Türk ve sanat filmi** sahneleri tutuyor.
 - En iyi karusel kalıbı merak kancası: "Sonunu kimseye anlatamayacağın 5 film" (928 beğeni / 84 yorum), "İzledikten sonra günlerce peşini bırakmayan 5 film" (274/25), "Türk sinemasının sessiz başyapıtları" (108/29).
 
-**Haftalık takvim (18:00):**
-- **Pazartesi, çarşamba:** karusel (aşağıdaki 1–4. bölümler). Konu merak kancalı liste ya da Türk/kült/animasyon seçkisi; iki karusel art arda aynı kalıbı kullanmasın. Takvim kaydı: `"platforms": ["instagram", "tiktok"], "tiktok_manual": true`. TikTok'ta aynı slaytlar fotoğraf gönderisi olarak TikTok Studio'da aynı saate zamanlanır.
-- **Salı, perşembe, cuma, cumartesi, pazar:** Reels. Önce o hafta dünyada konuşulan kült/tuhaf/animasyon/Türk film var mı bak (ör. yeni çıkan ve viral olan); yoksa kanıtlanmış tarzdan seç. Gişe aksiyon filmleri seçme.
+**Saat ve gün analizi (17 Aralık, son 200 gönderi, her gönderinin puanı kendi ayının medyanına bölündü):**
+- Reels: 12:00–14:00 arası 1,2–1,4 kat, 18:00–20:00 arası 0,4–0,7 kat. Günlerden pazartesi 1,8, pazar 1,5, cuma 1,3 kat.
+- Karusel: 20:00 1,19 kat, 18:00 1,0 kat, öğlen 0,5–0,8 kat. Günlerden pazar 1,5, cuma 1,3 kat; çarşamba en zayıf (0,8).
+
+**Haftalık takvim (1 Ocak 2027'den itibaren; 21 ve 23 Aralık karuselleri 18:00'de kalır):**
+- **Cuma ve pazar 20:00:** karusel (aşağıdaki 1–4. bölümler). Konu merak kancalı liste ya da Türk/kült/animasyon seçkisi; iki karusel art arda aynı kalıbı kullanmasın. Takvim kaydı: `"publish_at": "YYYY-MM-DDT20:00", "platforms": ["instagram", "tiktok"], "tiktok_manual": true`. TikTok'ta aynı slaytlar fotoğraf gönderisi olarak TikTok Studio'da aynı saate zamanlanır.
+- **Pazartesi, salı, çarşamba, perşembe, cumartesi 13:00:** Reels. Önce o hafta dünyada konuşulan kült/tuhaf/animasyon/Türk film var mı bak (ör. yeni çıkan ve viral olan); yoksa kanıtlanmış tarzdan seç. Gişe aksiyon filmleri seçme. En güçlü Reels'i pazartesiye koy.
+- **Geçiş haftası (24–31 Aralık):** karusel yok (o haftanın ikisi 21 ve 23 Aralık); hazır olan Reels'ler 13:00'e konur.
 - **Reels üretimi:** `python3 tools/reels/make_reel.py --src <film dosyası> --start <sahne> --dur 15-25 --hook "1. satır|2. satır" --id <YYYY-MM-DD>_reels_<kısa-ad> --caption <dosya>`. Gerçek film sahnesi zorunlu; arka plan + hareketli yazı ("slayt gösterisi") yasak. 4K kaynak varsa onu seç.
 - **Reels kaynağı:** Ali'nin Mac'teki `~/Downloads/FİLMLER/` klasörü. Mac'e ulaşılamıyorsa o günün Reels'ini `plans/reels_queue.json` kuyruğuna (film, yıl, sahne tarifi, kanca, açıklama) yaz; Mac'e ilk ulaşıldığında kuyruktaki Reels'ler sırayla üretilir ve en yakın boş günlere zamanlanır. Başka sitelerden film indirme.
 - **Reels yayını:** Instagram takvim kaydı `"platforms": ["instagram"], "kind": "reels", "tiktok_manual": true, "youtube_note": "YouTube Studio'da Shorts olarak zamanlandı"`. Aynı video TikTok Studio'da ve YouTube Studio'da (Derece kanalı) Shorts olarak aynı saate zamanlanır; takvime `"youtube"` ekleme, yoksa çift yüklenir.
@@ -67,16 +72,16 @@ Ali'nin kuralı: haftada 2 karusel, pazartesi ve çarşamba 18:00. Diğer günle
 - Türkçe, sade ve merak uyandıran bir dil kullan. Kapak başlığı ve açıklamanın ilk cümlesi güçlü bir kanca olsun; akışta yalnızca ilk satır görünür.
 - Türkçe metin içinde geçen İngilizce adı `<span lang='en'>…</span>` içine al; yoksa "İ" hatası çıkar.
 - Açıklama: kısa paragraflar, hashtag yok. Sonuna yoruma çeken tek bir soru koy, çünkü yorumlar puanda 3 kat sayılır.
-- Açıklamanın son satırı bir sonraki gönderiyi duyursun: `Bir sonraki gönderi <gün> 18:00'de: <tek cümle>`. Haftanın son gönderisi: `Yeni haftada da 18:00'de buradayız. Takipte kal.`
+- Açıklamanın son satırı bir sonraki gönderiyi duyursun: `Bir sonraki liste <gün> 20:00'de: <tek cümle>` (karuselde) ya da `Yarın 13:00'te yeni sahne geliyor.` (Reels'te). Saat, o gönderinin takvimdeki gerçek saatiyle aynı olmalı.
 
 ## 4. Üret, kontrol et, zamanla
 1. Bütün gönderileri üret, sonra bütün slaytları **tek iletişim sayfasında** gözle kontrol et: taşan metin, "İ" hatası, yazılı veya yanlış kare, tekrar eden kare. Sorunlu olanları düzeltip yalnız onları yeniden üret.
 2. `schedule.json` → `posts` listesine her gün için şunu ekle:
-   `{"id": "<id>", "folder": "posts/<id>", "publish_at": "YYYY-MM-DDT18:00", "platforms": ["instagram", "tiktok"], "status": "planned", "kind": "liste", "tiktok_manual": true}`.
+   `{"id": "<id>", "folder": "posts/<id>", "publish_at": "YYYY-MM-DDT20:00", "platforms": ["instagram", "tiktok"], "status": "planned", "kind": "liste", "tiktok_manual": true}`.
    Ardından `history.json`'a kullanılan filmleri ekle.
 3. Tek commit at (oturum atıf satırlarıyla), sonra `git pull --rebase && git push` yap. Paylaşım botu `schedule.json`'u güncelliyor olabilir.
 4. "Zamanı gelen gönderileri paylaş" iş akışını bir kez `dry_run=1` ile çalıştır. Bu deneme, görsellerin herkese açık adresten okunabildiğini doğrular.
-   Yayının kendisi `publish.yml` içindeki zamanlayıcılarla ve 18:00 görevinin `tetik/ping.txt` push'uyla başlar.
+   Yayının kendisi `publish.yml` içindeki zamanlayıcılarla ve akşam görevinin `tetik/ping.txt` push'uyla başlar (13:00 için 09:07, 11:37 ve 12:33 zamanlayıcıları; 20:00 için 15:07, 17:37 ve 19:33 zamanlayıcıları var).
 
 ## 5. Ali'ye rapor
 - `SendUserMessage` ve `SendUserFile` ile gönder. Raporun başına 2–3 satır yaz: geçen haftanın en iyi ve en kötü gönderisi, bu hafta neyi neden artırdığın.
