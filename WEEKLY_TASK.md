@@ -19,10 +19,10 @@ Ali'nin kuralı: haftada 2 karusel. 17 Aralık'ta Ali gün ve saatleri tamamen b
 - Reels: 12:00–14:00 arası 1,2–1,4 kat, 18:00–20:00 arası 0,4–0,7 kat. Günlerden pazartesi 1,8, pazar 1,5, cuma 1,3 kat.
 - Karusel: 20:00 1,19 kat, 18:00 1,0 kat, öğlen 0,5–0,8 kat. Günlerden pazar 1,5, cuma 1,3 kat; çarşamba en zayıf (0,8).
 
-**Haftalık takvim (1 Ocak 2027'den itibaren; 21 ve 23 Aralık karuselleri 18:00'de kalır):**
+**Haftalık takvim (4 Ocak 2027 haftasından itibaren):**
 - **Cuma ve pazar 20:00:** karusel (aşağıdaki 1–4. bölümler). Konu merak kancalı liste ya da Türk/kült/animasyon seçkisi; iki karusel art arda aynı kalıbı kullanmasın. Takvim kaydı: `"publish_at": "YYYY-MM-DDT20:00", "platforms": ["instagram", "tiktok"], "tiktok_manual": true`. TikTok'ta aynı slaytlar fotoğraf gönderisi olarak TikTok Studio'da aynı saate zamanlanır.
 - **Pazartesi, salı, çarşamba, perşembe, cumartesi 13:00:** Reels. Önce o hafta dünyada konuşulan kült/tuhaf/animasyon/Türk film var mı bak (ör. yeni çıkan ve viral olan); yoksa kanıtlanmış tarzdan seç. Gişe aksiyon filmleri seçme. En güçlü Reels'i pazartesiye koy.
-- **Geçiş haftası (24–31 Aralık):** karusel yok (o haftanın ikisi 21 ve 23 Aralık); hazır olan Reels'ler 13:00'e konur.
+- **Geçiş (zaten planlananlar değişmez; TikTok planlı gönderiyi düzenlemiyor):** 21 ve 23 Aralık karuselleri 18:00'de kalır. 23 Aralık açıklaması "Pazartesi 18:00'de yeni liste geliyor" dediği için 28 Aralık pazartesi 18:00'de karusel var. 1 Ocak cuma Reels 13:00, 3 Ocak pazar karusel 20:00. 24–31 Aralık arası diğer günler Reels 13:00.
 - **Reels üretimi:** `python3 tools/reels/make_reel.py --src <film dosyası> --start <sahne> --dur 15-25 --hook "1. satır|2. satır" --id <YYYY-MM-DD>_reels_<kısa-ad> --caption <dosya>`. Gerçek film sahnesi zorunlu; arka plan + hareketli yazı ("slayt gösterisi") yasak. 4K kaynak varsa onu seç.
 - **Reels kaynağı:** Ali'nin Mac'teki `~/Downloads/FİLMLER/` klasörü. Mac'e ulaşılamıyorsa o günün Reels'ini `plans/reels_queue.json` kuyruğuna (film, yıl, sahne tarifi, kanca, açıklama) yaz; Mac'e ilk ulaşıldığında kuyruktaki Reels'ler sırayla üretilir ve en yakın boş günlere zamanlanır. Başka sitelerden film indirme.
 - **Reels yayını:** Instagram takvim kaydı `"platforms": ["instagram"], "kind": "reels", "tiktok_manual": true, "youtube_note": "YouTube Studio'da Shorts olarak zamanlandı"`. Aynı video TikTok Studio'da ve YouTube Studio'da (Derece kanalı) Shorts olarak aynı saate zamanlanır; takvime `"youtube"` ekleme, yoksa çift yüklenir.
