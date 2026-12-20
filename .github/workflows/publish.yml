@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: publish
@@ -58,3 +59,27 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add schedule.json
           git diff --cached --quiet || (git commit -m "Paylaşım durumu güncellendi" && git pull --rebase && git push)
+
+  nobet:
+    # Gönderiden 5,5-11 saat önce çalışan bir iş, uyuyup publish.yml'i gönderiye ~5 saat kala yeniden başlatır.
+    # Böylece 18:00/20:00 gönderisi akşam zamanlayıcısına veya bulut görevine bağlı kalmaz.
+    needs: publish
+    if: ${{ always() && (github.event.inputs.dry_run || '0') != '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Sıradaki gönderiye göre bekle ve yeniden başlat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          out=$(python3 scripts/nobet.py)
+          echo "$out"
+          secs=$(echo "$out" | tail -n1)
+          if [ "$secs" -gt 0 ]; then
+            sleep "$secs"
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/publish.yml/dispatches" -f ref=main
+            echo "publish.yml yeniden başlatıldı"
+          fi
