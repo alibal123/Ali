@@ -877,9 +877,13 @@
         "instagram",
         "tiktok"
       ],
-      "status": "planned",
+      "status": "published",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "results": {
+        "instagram": "17963611530327821"
+      },
+      "published_at": "2026-12-21T18:00+03:00"
     },
     {
       "id": "2026-12-23_liste_turk-sinemasi",
