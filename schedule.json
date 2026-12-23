@@ -893,9 +893,13 @@
         "instagram",
         "tiktok"
       ],
-      "status": "planned",
+      "status": "published",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "results": {
+        "instagram": "18124754408007506"
+      },
+      "published_at": "2026-12-23T18:00+03:00"
     }
   ]
 }
