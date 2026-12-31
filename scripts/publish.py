@@ -9,7 +9,7 @@ import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-API = "https://graph.instagram.com/v21.0"
+API = "https://graph.instagram.com/v25.0"
 TOKEN = os.environ["IG_TOKEN"]
 IG_USER = os.environ["IG_USER_ID"]
 REPO = os.environ["GITHUB_REPOSITORY"]

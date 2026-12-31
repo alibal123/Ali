@@ -14,6 +14,9 @@ schedule.json                     → ne zaman, hangi platformda
 { "id": "gun1_liste", "folder": "posts/gun1_liste",
   "publish_at": "2026-10-01T20:00", "platforms": ["instagram"], "status": "planned" }
 ```
+**Görevler:** içerik üretimi `WEEKLY_TASK.md` (cuma ve cumartesi sabahı), yayın kontrolü her akşam 18:14. Veri: `insights/RAPOR.md`.
+**API sürümü:** v25.0, Meta tarafında 29 Temmuz 2028'e kadar geçerli (`scripts/publish.py`, `scripts/insights.py`).
+
 Saatler İstanbul saatidir. Paylaşılınca `status` → `published` olur; hata olursa `failed` ve `error` alanı yazılır.
 
 ## Tek seferlik kurulum
@@ -44,10 +47,10 @@ Actions → **Zamanı gelen gönderileri paylaş** → **Run workflow** → `dry
 Hata yoksa gerçek paylaşım zamanlanan saatte kendiliğinden yapılır.
 
 ## Claude'un rolü
-Claude'a GitHub bağlandığında (claude.ai → Ayarlar → Bağlayıcılar → GitHub) Claude her hafta yeni gönderileri
+Claude her hafta yeni gönderileri
 hazırlayıp `posts/` klasörüne ekler ve `schedule.json`'a tarih/saat yazar. Paylaşımı GitHub Actions yapar.
 
 ## Sınırlar
 - Instagram API ile günde en fazla 100 paylaşım yapılabilir.
 - Görseller JPG olmalı; karusel en fazla 10 görsel.
-- Actions zamanlaması birkaç dakika kayabilir (20:00 → 20:00–20:15 arası).
+- Actions zamanlaması birkaç dakika kayabilir ; `nobet` işi gönderi saatine kadar bekleyerek bunu önler.

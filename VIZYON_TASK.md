@@ -1,3 +1,5 @@
+> **DEVRE DIŞI (31 Aralık 2026).** 13:00 görevi 14 Kasım'da kapatıldı; 4 vizyon gönderisinin hiçbiri yayılmadı. Geçerli talimat: `WEEKLY_TASK.md`.
+
 # Vizyon görevi — derecefilm (13:00 gönderisi)
 
 Ali'nin 28 Ekim 2026 planına göre vizyon gönderisi **13:00**'te çıkar. Ali bu gönderiyi açtığında görev en az 90 dakika önce çalışmalı, örneğin 11:20'de.

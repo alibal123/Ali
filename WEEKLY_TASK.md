@@ -1,94 +1,65 @@
 # Derece Film içerik görevi (@derecefilm)
 
-Bu dosya, derecefilm gönderilerini hazırlayan zamanlanmış Claude görevinin tek geçerli talimatıdır.
-Kaynak: Ali'nin 28 Ekim 2026 planı. 10 Ekim ve 23 Ekim tarihli eski planlar buna birleştirildi; eski hâlleri git geçmişinde duruyor.
-Ali tamamen otomatik istiyor: onay bekleme, hazırla, zamanla. Sonunda önizlemeyi Ali'ye gönder.
+Bu dosya zamanlanmış Claude görevinin **tek geçerli** talimatıdır (31 Aralık 2026'da verilerle baştan yazıldı; eski sürümler git geçmişinde).
+Ali her şeyi otomatik istiyor: onay bekleme, hazırla, zamanla, sonunda önizleme gönder. Türkçe ve kısa yaz.
 
-Son durum (17 Aralık 2026): 11–16 Aralık arasında 3 Reels ve 2 Doomsday karuseli çıktı. 17 Aralık'tan sonrası bu dosyadaki yeni düzene göre ilerler.
+## 0. Gerek var mı? (ucuz kontrol)
+`schedule.json` içinde bugünden sonraki son `planned` gönderi 5 günden uzaktaysa tek satır yaz ve dur: "Kuyruk <tarih>'e kadar dolu."
+Değilse o tarihten sonraki **4 gönderiyi** hazırla.
 
-## GÜNCEL DÜZEN (Ali'nin 11 Aralık kuralı, 17 Aralık'ta işlendi): bu bölüm aşağıdakilerin hepsinin üstündedir
-Ali'nin kuralı: haftada 2 karusel. 17 Aralık'ta Ali gün ve saatleri tamamen bize bıraktı ("derecefilm için de hepsini sen belirle ve otomatik olsun"); aşağıdaki takvim verilere göre seçildi. Diğer günler son haftada dünyada en çok etkileşim alan filmler ve gönderiler üzerinden ilerler. Her gönderi TikTok için de hazırlanır; videolar YouTube Shorts ve TikTok biçimine uyarlanır.
+## 1. Neyi neden paylaşıyoruz
+`insights/RAPOR.md` ve `insights/strategy.json` her gün güncellenir (erişim, kaydetme, paylaşım, takip). Önce onları oku. 31 Aralık'ta görülen tablo:
+- Gönderilerin getirdiği takibin neredeyse tamamı (yaklaşık 950'nin 900'ü) **film listelerinden** geldi. Haber, vizyon, oyun, gişe filmi, karşılaştırma, veri ve tek film tanıtımı hiç yayılmadı. Bunları yapma.
+- Karuseller ya ~1.000 kişide kalıyor ya da on binlere çıkıyor. 29 listenin 5'i tuttu. Hedef her gönderinin tutması değil, kanıtlanmış kalıpla **haftada 4 deneme** yapmak.
+- Tutanların ortak yanı: kapakta tek cümlelik merak ya da itiraf, 5 film, çoğu kişinin izlemediği ama adını duyduğu filmler, her filmde tek çarpıcı bilgi. Kaydetme oranı %3 üstü, paylaşım %1,5 üstü.
+- Aynı başlık ikinci kez çalışmıyor ("Sonunu anlatma": 88.993 erişim, tekrarı 1.953). Kalıbı koru, cümleyi ve konuyu değiştir.
+- Türk sineması listeleri iki kez tuttu. Haftada bir tane olsun, ama açısı hep farklı olsun.
+- İlişki/şehir hayatı esprili başlıklar (situationship, ghostlanma, red flag) tutmadı.
 
-**Neden (17 Aralık analizi, son 200 gönderi):**
-- Reels medyan puanı 72,5, karusel 14,5. Hesabın en çok tutan 10 gönderisinin hepsi Reels: Four Lions, Shrek the Third, Fantastic Mr. Fox, 964 Pinocchio, Duvara Karşı, Narın Rengi, İstanbul Hatırası, Bir Koyun Polisiyesi, Yeti, They Will Kill You.
-- Video medyanı aylara göre: Nisan 62, Mayıs 126, Haziran 135, Temmuz 202, Ağustos 169. Eylül'de düzenli Reels durdu (Eylül 44, Ekim 41) ve Aralık'ta 7,5'e düştü. Erişimi geri getirecek şey düzenli Reels.
-- Aralık'taki yeni vizyon aksiyon Reels'leri (The Furious 0, Black Box 6, Your Mother 9) ve Doomsday karuselleri (5 ve 3) tutmadı. Gişe filmi değil, **kült, tuhaf, animasyon, Türk ve sanat filmi** sahneleri tutuyor.
-- En iyi karusel kalıbı merak kancası: "Sonunu kimseye anlatamayacağın 5 film" (928 beğeni / 84 yorum), "İzledikten sonra günlerce peşini bırakmayan 5 film" (274/25), "Türk sinemasının sessiz başyapıtları" (108/29).
+**Büyüyen film üreticilerinden dersler** (ayrıntı: `plans/uretici_takip.json`):
+- @bymarinamay (205 B, 334 gönderi), @cinesantiaro (27,9 B, 73 gönderi): kendi tasarladıkları karuseller, film karesini baskı dokusu/tek renk ile işliyorlar, konu "duygu ya da durum + film".
+- @alierengez (105 B, Türkçe): "günlerce aklından çıkmayacak", "rahatsız edici", "ezber bozan" + sayı + film önerisi. Tutan başlığı bölüm bölüm sürdürüyor.
+- Instagram 30 Nisan 2026'dan beri çoğunlukla başkasının içeriğini paylaşan hesabı önerilerden çıkarıyor (son 30 güne bakar). Ham film klibi, sadece filigran ya da altyazı eklemek özgün sayılmaz; yeni bilgi ve kendi tasarımın eklenmiş karusel sayılır.
 
-**Saat ve gün analizi (17 Aralık, son 200 gönderi, her gönderinin puanı kendi ayının medyanına bölündü):**
-- Reels: 12:00–14:00 arası 1,2–1,4 kat, 18:00–20:00 arası 0,4–0,7 kat. Günlerden pazartesi 1,8, pazar 1,5, cuma 1,3 kat.
-- Karusel: 20:00 1,19 kat, 18:00 1,0 kat, öğlen 0,5–0,8 kat. Günlerden pazar 1,5, cuma 1,3 kat; çarşamba en zayıf (0,8).
+## 2. Takvim
+- **Pazar, salı, perşembe, cumartesi 18:00:** karusel. Takipçilerin en kalabalık olduğu dilim 18:00-21:00 ve en çok tutan üç gönderi de 18:00-20:20 arasında çıktı.
+- Dört gönderinin biri Türk sineması, biri tuhaf/kült, ikisi serbest (durum, süre, gerçek hikâye, itiraf, yönetmen bağı...).
+- **Reels:** varsayılan olarak yok. Tutan Reels'lerde ortalama izlenme 14-33 sn idi; Aralık'ta kesme kurgulu olanlar 5-7 sn'de kaldı ve 600-900 kişide durdu. Yalnızca şu ikisi birlikte varsa yap: (a) tek kesintisiz, kendi başına anlaşılan bir sahne ya da baştan sona tek hikâye anlatımı, (b) kaynağı resmî fragman/basın görüntüsü ya da telifsiz film. Tam ekran dikey, bulanık arka plan yok. Film indirme sitesi kullanma.
+- 48 saat sonra 5.000 erişimi geçen gönderinin konusunu iki hafta içinde yeni bir açıyla sürdür.
 
-**Haftalık takvim (4 Ocak 2027 haftasından itibaren):**
-- **Cuma ve pazar 20:00:** karusel (aşağıdaki 1–4. bölümler). Konu merak kancalı liste ya da Türk/kült/animasyon seçkisi; iki karusel art arda aynı kalıbı kullanmasın. Takvim kaydı: `"publish_at": "YYYY-MM-DDT20:00", "platforms": ["instagram", "tiktok"], "tiktok_manual": true`. TikTok'ta aynı slaytlar fotoğraf gönderisi olarak TikTok Studio'da aynı saate zamanlanır.
-- **Pazartesi, salı, çarşamba, perşembe, cumartesi 13:00:** Reels. Önce o hafta dünyada konuşulan kült/tuhaf/animasyon/Türk film var mı bak (ör. yeni çıkan ve viral olan); yoksa kanıtlanmış tarzdan seç. Gişe aksiyon filmleri seçme. En güçlü Reels'i pazartesiye koy.
-- **Geçiş (zaten planlananlar değişmez; TikTok planlı gönderiyi düzenlemiyor):** 21 ve 23 Aralık karuselleri 18:00'de kalır. 23 Aralık açıklaması "Pazartesi 18:00'de yeni liste geliyor" dediği için 28 Aralık pazartesi 18:00'de karusel var. 1 Ocak cuma Reels 13:00, 3 Ocak pazar karusel 20:00. 24–31 Aralık arası diğer günler Reels 13:00.
-- **Reels üretimi:** `python3 tools/reels/make_reel.py --src <film dosyası> --start <sahne> --dur 15-25 --hook "1. satır|2. satır" --id <YYYY-MM-DD>_reels_<kısa-ad> --caption <dosya>`. Gerçek film sahnesi zorunlu; arka plan + hareketli yazı ("slayt gösterisi") yasak. 4K kaynak varsa onu seç.
-- **Reels kaynağı:** Ali'nin Mac'teki `~/Downloads/FİLMLER/` klasörü. Mac'e ulaşılamıyorsa o günün Reels'ini `plans/reels_queue.json` kuyruğuna (film, yıl, sahne tarifi, kanca, açıklama) yaz; Mac'e ilk ulaşıldığında kuyruktaki Reels'ler sırayla üretilir ve en yakın boş günlere zamanlanır. Başka sitelerden film indirme.
-- **Reels yayını:** Instagram takvim kaydı `"platforms": ["instagram"], "kind": "reels", "tiktok_manual": true, "youtube_note": "YouTube Studio'da Shorts olarak zamanlandı"`. Aynı video TikTok Studio'da ve YouTube Studio'da (Derece kanalı) Shorts olarak aynı saate zamanlanır; takvime `"youtube"` ekleme, yoksa çift yüklenir.
-- **Kanca:** 2 satır, satır başına en çok 20 karakter. **Açıklama:** "Film (yıl)" ile başlar, 2–3 kısa paragraf, yoruma çeken tek soruyla biter. Hashtag yok.
-- **Ölçüt (7 Ocak 2027):** `python3 scripts/analyze.py` ile 17 Aralık sonrası Reels'lerin ve karusellerin medyan puanı (beğeni + 3 × yorum). Hangisi düşükse ertesi hafta onun konusunu değiştir.
+## 3. Hazırlık
+- Depo: `git clone --depth 1 https://github.com/alibal123/Ali /home/claude/Ali` (varsa `git pull --rebase`). Push gerekiyorsa add_repo ile `push` erişimi al (owner alibal123, repo Ali).
+- `history.json` → `films`: oradaki hiçbir filmi tekrar seçme. Hint filmi seçme.
+- Yazı tipleri: `cd tools && npm i --silent --no-save @fontsource/oswald @fontsource/anton @fontsource/inter @fontsource/dm-serif-display @fontsource/playfair-display @fontsource/archivo-black @fontsource/bebas-neue @fontsource/fraunces @fontsource/bricolage-grotesque @fontsource/instrument-serif`.
+- Güncel bak: WebSearch ile son 2 haftada hangi filmlerin/temaların konuşulduğuna bak; tarayıcıda Instagram açıksa "movies to watch" ve "film onerileri" aramalarından takipçisine göre çok beğeni almış son gönderilere bak. Kopyalama, kalıbı al.
 
-**Değişmez kurallar:** Hesap iş veya kurgu DM'i atmaz. Logo kullanılır, Ali'nin fotoğrafı asla. Spoiler, çıplaklık, ağır şiddet yok. Hiçbir şeyi silme (gönderi, dosya, taslak). Ücretli kredi harcama, satın alma yapma; önce yerel ve ücretsiz araçlar.
+## 4. Kareler
+1. TMDB kimliğini bul: `https://www.themoviedb.org/search/movie?query=<ad> y:<yıl>`. Sonra `https://www.themoviedb.org/movie/<id>/images/backdrops?image_language=xx` sayfasından yazısız karelerin `/t/p/original/<yol>.jpg` adreslerini al (tarayıcıyla; olmazsa WebFetch ile dene). Film başına 5-6 aday.
+2. Hepsini tek seferde `assets/stills/request.json`'a ekle (`"o27_<film>_<n>": "https://image.tmdb.org/t/p/original/<yol>.jpg"`), tek push. "Sahne karelerini indir" akışı 1-2 dakikada indirir; `git pull --rebase` yap.
+3. İletişim sayfası yapıp **gözle bak**. Afiş, kolaj, hayran çizimi, yazılı kare, silah, kan, çıplaklık kullanma. Bir gönderide aynı kareyi iki kez kullanma.
 
-## Takvim (eski düzen, GÜNCEL DÜZEN'le çelişirse GÜNCEL DÜZEN geçerli)
-- **13:00 gönderisi (Ali açarsa):** yaklaşan veya güncel vizyon filmleri. Kuralları `VIZYON_TASK.md` dosyasında.
-- Hangi günler: `schedule.json`'daki son `publish_at` tarihinden sonraki günden başla, önündeki 7 günü planla. Dolu günleri atla.
+## 5. Tasarım
+- Örnek motor: `tools/ocak/gonderi.py` (dört ayrı görsel dil, taşma/çakışma denetimi). Kopyalayıp `tools/<ay>/gonderi.py` yap, `python3` ile burada üret. Chromium yoksa `render-posts.yml`'i `script` girdisiyle çalıştır.
+- 1080×1350, kapak + 5 film = 6 görsel. Kapak tam sayfa tek kare, büyük kalın başlık. **Her gönderinin yazı tipi, rengi ve düzeni öncekilerden farklı** olsun; ızgarada yan yana aynı şablon görünmesin.
+- Çok sade: kutu, çerçeve, madde işareti, numaralı paragraf, eğik kart, bant, çıkartma yok. Gönderi içinde tek başlık boyu. Yazı yüze binmesin, okunaklı olsun, tek kelimelik satır sonu kalmasın.
+- Her film görselinde: ad, yönetmen ve yıl, en çok üç satırlık tek çarpıcı bilgi. Spoiler yok. Türkçe büyük harfte İ/ı doğru olsun.
+- Küçük logo (`assets/logo/`), rengi gönderiye göre. "derecefilm" yazısı ve Ali'nin fotoğrafı kullanılmaz.
+- Üretimden sonra bütün görselleri gözle kontrol et; bir sinema sayfasının tasarımcısı bunu yayınlar mıydı? Değilse düzelt.
 
-## 0. Hazırlık (tek seferde yap)
-- Depo: `alibal123/Ali`, `main` dalı. Klonla ya da `git pull --rebase` yap.
-- Kurulum: `pip install playwright pillow --break-system-packages` ve
-  `npm i --prefix tools @fontsource/oswald @fontsource/inter @fontsource/playfair-display @fontsource/courier-prime @fontsource/dm-serif-display`.
-  Bu yazı tiplerinin hepsi gerekli; biri eksik olursa başlıklar yedek yazı tipiyle çıkar.
-- Analiz: `python3 scripts/analyze.py` çalıştır, sonra `insights/RAPOR.md` ve `insights/strategy.json` dosyalarını oku.
-  - Format dağılımı için `strategy.json` içindeki haftalık plana uy. Puanı en düşük formatı bu hafta kullanma.
-  - Tema için `top_carousels` ve `top_all` listelerine bak. Şimdiye kadar en çok tutanlar şunlar oldu: merak kancalı listeler ("Sonunu kimseye anlatamayacağın 5 film", karusel rekoru 721 beğeni / 69 yorum), Türk sineması, kült, tuhaf ve animasyon filmler.
-- `history.json` dosyasını oku; orada geçen filmleri tekrar seçme.
-- Film kaynakları:
-  - Mac açıksa Ali'nin izleme listesi: `~/Downloads/DERECE FİLM/İzlenecek Filmler Listesi.pdf`.
-  - Mac kapalıysa `history.json` ve kendi bilgine dayan.
+## 6. Metin
+- Her ödül, süre, tarih ve "gerçek hikâye" bilgisi en az **iki kaynakta** geçmeli. Emin değilsen yazma.
+- Açıklama: ilk satır kancayı sürdürür (film adlarıyla başlama), sonra filmler alt alta (yıl), sonra kaydetmeye ya da birine göndermeye yönelten tek cümle. **Sonda soru sorma.** En çok 3 etiket. Kaynak varsa tek satır.
+- `tiktok_title.txt`: en çok 90 karakter.
 
-## 1. Tasarım
-- **Tasarım sistemi:** `tools/week2/pro.py` (kapak mozaik/hero, film/bilgi/eşleştirme slaytları, CTA). Örnekler: `tools/week2/p01.py … p10.py`. Çalıştırma: `python3 tools/week2/run.py pXX`.
-- `tools/week2/engine.py` yazıyı otomatik sığdırır. Çıktıda `UYARI` kalmayana kadar metni kısalt.
-- Kapak: tam sayfa sahne karesi (`hero`). Başlıkta merak kancası olsun ve kanca her gönderide farklı olsun.
-- Kapakta ve her film slaytında yazısız, logosuz gerçek sahne karesi kullan. Bir gönderide aynı kareyi iki kez kullanma; kapak kolajı ile film slaytı aynı filmin farklı karelerini kullansın.
-- Her slaytta `assets/logo/` logosu sabit konumda dursun (`logo()`). Slaytta ve açıklamada "derecefilm" yazısı kullanma.
-- Kullanma: eğik kart, bant, çıkartma, rastgele daire, `tools/studio.py`, Higgsfield. Ali 12–21 Ekim'de bunlarla yapılan tasarımları beğenmeyip sildirdi.
-- Renk: her gönderide farklı vurgu rengi kullan. Tek renkli, birbirinin aynısı gönderiler olmasın.
+## 7. Zamanla
+1. `schedule.json` → `posts`: `{"id","folder":"posts/<id>","publish_at":"YYYY-MM-DDT18:00","platforms":["instagram","tiktok"],"status":"planned","kind":"liste","tiktok_manual":true}`. Kimlik: `YYYY-MM-DD_liste_<kısa-ad>`.
+2. `history.json` → `films` listesine kullanılan filmleri ekle.
+3. Tek commit, `git pull --rebase`, `git push origin HEAD:main`. Bot da schedule.json yazıyor; çakışırsa botun yazdığı durumları koru.
+4. Yayını GitHub kendi yapar (`publish.yml`, içindeki nöbet işi gönderi saatine kadar bekler). Akşam görevi 18:14'te kontrol eder.
+5. Mac'teki tarayıcıda TikTok Studio oturumu açıksa aynı görselleri aynı saate zamanla; değilse atla ve raporda tek satır söyle.
 
-## 2. Sahne kareleri (toplu yap)
-1. Haftanın bütün filmleri için yazısız kare adreslerini önce topla:
-   - TMDB id'sini film adı ve yılıyla WebSearch'te bul.
-   - Bulut tarayıcıda `https://www.themoviedb.org/movie/<TMDB-id>/images/backdrops?image_language=xx` sayfasını aç ("No Language" = üstünde yazı olmayan kareler). Sayfadaki `https://image.tmdb.org/t/p/original/<yol>.jpg` bağlantılarını al. Çerez bandında "Reject All" seç.
-   - Poster/kolaj/hayran çizimi gibi görünenleri, silah, kan, çıplaklık içerenleri alma. Film başına 3–4 aday yeter.
-   - Eski yol (`tmdb-backdrops.yml`, wrathofhobo) 403/429 veriyor, kullanma.
-2. **Bütün adresleri tek seferde** `assets/stills/request.json` dosyasına ekle (ad biçimi: `dAA_<film>_<n>`, ör. `d21_game_1`), tek commit ve tek push yap. "Sahne karelerini indir" iş akışı bir kez çalışır. 1–2 dakika sonra `git pull` yap ve kareleri gözle kontrol et.
-3. Yazılı backdrop'larda yazısız bölgeyi PIL ile kırp ve `assets/stills/lc_<ad>.jpg` olarak kaydet.
-4. Mac açıksa (isteğe bağlı): `~/Downloads/FİLMLER/` altındaki filmlerden ffmpeg ile gerçek kare çıkarabilirsin. Çıplaklık ve şiddet içeren kareleri kullanma.
-5. Slaytları bu kapta üretme (Chromium indirilemiyor): tasarım modülünü `tools/haftalik/` altına koy ve push et; "Gönderi görsellerini üret" iş akışı GitHub'da üretip `posts/` altına işler. Sonra `git pull` ile slaytları açıp tek tek bak.
+## 8. Rapor
+Önce 2-3 satır: geçen haftanın en iyi ve en kötü gönderisi (erişim, kaydetme, takip) ve bu hafta neyi neden değiştirdiğin. Sonra takvim ve bütün görsellerin iletişim sayfası (SendUserFile). `plans/uretici_takip.json`'daki takipçi sayılarını tarayıcı varsa güncelle.
 
-## 3. Metin
-- Türkçe, sade ve merak uyandıran bir dil kullan. Kapak başlığı ve açıklamanın ilk cümlesi güçlü bir kanca olsun; akışta yalnızca ilk satır görünür.
-- Türkçe metin içinde geçen İngilizce adı `<span lang='en'>…</span>` içine al; yoksa "İ" hatası çıkar.
-- Açıklama: kısa paragraflar, hashtag yok. Sonuna yoruma çeken tek bir soru koy, çünkü yorumlar puanda 3 kat sayılır.
-- Açıklamanın son satırı bir sonraki gönderiyi duyursun: `Bir sonraki liste <gün> 20:00'de: <tek cümle>` (karuselde) ya da `Yarın 13:00'te yeni sahne geliyor.` (Reels'te). Saat, o gönderinin takvimdeki gerçek saatiyle aynı olmalı.
-
-## 4. Üret, kontrol et, zamanla
-1. Bütün gönderileri üret, sonra bütün slaytları **tek iletişim sayfasında** gözle kontrol et: taşan metin, "İ" hatası, yazılı veya yanlış kare, tekrar eden kare. Sorunlu olanları düzeltip yalnız onları yeniden üret.
-2. `schedule.json` → `posts` listesine her gün için şunu ekle:
-   `{"id": "<id>", "folder": "posts/<id>", "publish_at": "YYYY-MM-DDT20:00", "platforms": ["instagram", "tiktok"], "status": "planned", "kind": "liste", "tiktok_manual": true}`.
-   Ardından `history.json`'a kullanılan filmleri ekle.
-3. Tek commit at (oturum atıf satırlarıyla), sonra `git pull --rebase && git push` yap. Paylaşım botu `schedule.json`'u güncelliyor olabilir.
-4. "Zamanı gelen gönderileri paylaş" iş akışını bir kez `dry_run=1` ile çalıştır. Bu deneme, görsellerin herkese açık adresten okunabildiğini doğrular.
-   Yayının kendisi `publish.yml` içindeki zamanlayıcılarla ve akşam görevinin `tetik/ping.txt` push'uyla başlar (13:00 için 09:07, 11:37 ve 12:33 zamanlayıcıları; 20:00 için 15:07, 17:37 ve 19:33 zamanlayıcıları var).
-
-## 5. Ali'ye rapor
-- `SendUserMessage` ve `SendUserFile` ile gönder. Raporun başına 2–3 satır yaz: geçen haftanın en iyi ve en kötü gönderisi, bu hafta neyi neden artırdığın.
-- Haftanın takvimini (gün · tür · filmler) ve iletişim sayfasını ekle.
-- Önceki haftanın durumunu yaz: kaç gönderi `published`, kaçı `failed`. `failed` olanların hatasını ekle.
-
-## Sınırlar
-- Instagram API: günde en fazla 100 paylaşım; karusel en fazla 10 görsel ve JPG olmalı.
-- TikTok API her paylaşımda kullanıcı onayı istiyor; bu yüzden TikTok ve YouTube Shorts zamanlaması TikTok Studio ve YouTube Studio üzerinden yapılır (Ali 11 Aralık'ta Derece Film paylaşımlarına onay verdi).
-- Gizli anahtarlara (IG_TOKEN vb.) dokunma.
+## Değişmez kurallar
+Hesaptan iş/kurgu DM'i atılmaz. Hiçbir gönderi ya da dosya silinmez. Ücretli kredi harcanmaz, satın alma yapılmaz. Gizli anahtarlara (IG_TOKEN vb.) dokunulmaz.

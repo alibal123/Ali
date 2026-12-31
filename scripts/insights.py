@@ -9,7 +9,7 @@ import json, os, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-API = "https://graph.instagram.com/v21.0"
+API = "https://graph.instagram.com/v25.0"
 TOKEN = os.environ["IG_TOKEN"]
 LIMIT = int(os.environ.get("MAX_MEDIA", "200"))
 DETAIL_DAYS = int(os.environ.get("DETAIL_DAYS", "45"))

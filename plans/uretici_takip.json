@@ -1,0 +1,65 @@
+{
+ "not": "Büyüyen film içerik üreticileri. Takipçi sayısı her ölçümde tarihle eklenir; hız buradan hesaplanır. Rakamlar Instagram profilinden elle okundu.",
+ "ureticiler": [
+  {
+   "hesap": "cinesantiaro",
+   "dil": "İngilizce",
+   "gonderi": 73,
+   "takipci": {
+    "2026-12-31": 27900
+   },
+   "bicim": "Ruh hâline göre film karuseli; kendi dekupajı, kâğıt dokusu, sabit serif yazı",
+   "notlar": "16 Ekim'den sonra Reels'ten karusele geçti. Yalnızlık listesi 2.485, 'seni iyileştirmez, yanında oturur' listesi 7.061 beğeni; diğerleri 200-330. Yani onda da birkaç gönderi hesabı taşıyor."
+  },
+  {
+   "hesap": "bymarinamay",
+   "dil": "İngilizce",
+   "gonderi": 334,
+   "takipci": {
+    "2026-12-31": 205000
+   },
+   "bicim": "Tek renk zemin üstünde noktalı baskı portre + büyük başlık",
+   "notlar": "30 Aralık 'az konuşulan 2026 filmleri' 15 saatte 3.718 beğeni; 18 Kasım 'yaklaşan filmler 35. bölüm' 9.534 beğeni. Seri mantığı."
+  },
+  {
+   "hesap": "volentless",
+   "dil": "İngilizce",
+   "gonderi": 241,
+   "takipci": {
+    "2026-12-31": 248000
+   },
+   "bicim": "Kareleri dikeye tamamlayan kendi işlemesi",
+   "notlar": "Yıl sonu karuseli 2.618 beğeni."
+  },
+  {
+   "hesap": "alierengez",
+   "dil": "Türkçe",
+   "gonderi": 251,
+   "takipci": {
+    "2026-12-31": 105000
+   },
+   "bicim": "Kameraya konuşan öneri videosu, aynı dekor, 'sayı + sıfat + film önerisi' kapağı",
+   "notlar": "15 Aralık 'izledikten sonra günlerce aklınızdan çıkmayacak 3 film' 1.454 beğeni / 111 yorum. Tutan başlığa 'Bölüm 2' yapıyor."
+  },
+  {
+   "hesap": "nisaaknsz",
+   "dil": "Türkçe",
+   "gonderi": 187,
+   "takipci": {
+    "2026-12-31": 3417
+   },
+   "bicim": "Fotoğraf duygusunda karusel",
+   "notlar": "14 Kasım kış akşamı filmleri 6.881 beğeni; küçük hesapta mevsim + his konusu patladı."
+  },
+  {
+   "hesap": "rubenscott",
+   "dil": "İngilizce",
+   "gonderi": 389,
+   "takipci": {
+    "2026-12-31": 189000
+   },
+   "bicim": "Film yapımı ipuçları ve liste karuselleri",
+   "notlar": ""
+  }
+ ]
+}

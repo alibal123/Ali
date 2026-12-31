@@ -1017,6 +1017,54 @@
       "status": "planned",
       "kind": "liste",
       "tiktok_manual": true
+    },
+    {
+      "id": "2027-01-03_liste_90-dakika",
+      "folder": "posts/2027-01-03_liste_90-dakika",
+      "publish_at": "2027-01-03T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
+    },
+    {
+      "id": "2027-01-05_liste_hepsi-yasandi",
+      "folder": "posts/2027-01-05_liste_hepsi-yasandi",
+      "publish_at": "2027-01-05T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
+    },
+    {
+      "id": "2027-01-07_liste_bir-daha-izleyemedik",
+      "folder": "posts/2027-01-07_liste_bir-daha-izleyemedik",
+      "publish_at": "2027-01-07T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
+    },
+    {
+      "id": "2027-01-09_liste_kimseye-oneremem",
+      "folder": "posts/2027-01-09_liste_kimseye-oneremem",
+      "publish_at": "2027-01-09T18:00",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "status": "planned",
+      "kind": "liste",
+      "tiktok_manual": true
     }
   ]
 }
