@@ -1004,7 +1004,8 @@
       ],
       "status": "planned",
       "kind": "reels",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "tiktok_zamanlandi": true
     },
     {
       "id": "2027-01-01_liste_2027-tarihleri",
@@ -1016,7 +1017,8 @@
       ],
       "status": "planned",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "tiktok_zamanlandi": true
     },
     {
       "id": "2027-01-03_liste_90-dakika",
@@ -1028,7 +1030,8 @@
       ],
       "status": "planned",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "tiktok_zamanlandi": true
     },
     {
       "id": "2027-01-05_liste_hepsi-yasandi",
@@ -1040,7 +1043,8 @@
       ],
       "status": "planned",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "tiktok_zamanlandi": true
     },
     {
       "id": "2027-01-07_liste_bir-daha-izleyemedik",
@@ -1052,7 +1056,8 @@
       ],
       "status": "planned",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "tiktok_zamanlandi": true
     },
     {
       "id": "2027-01-09_liste_kimseye-oneremem",
@@ -1064,7 +1069,8 @@
       ],
       "status": "planned",
       "kind": "liste",
-      "tiktok_manual": true
+      "tiktok_manual": true,
+      "tiktok_zamanlandi": true
     }
   ]
 }

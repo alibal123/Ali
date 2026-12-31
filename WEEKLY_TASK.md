@@ -56,7 +56,10 @@ Değilse o tarihten sonraki **4 gönderiyi** hazırla.
 2. `history.json` → `films` listesine kullanılan filmleri ekle.
 3. Tek commit, `git pull --rebase`, `git push origin HEAD:main`. Bot da schedule.json yazıyor; çakışırsa botun yazdığı durumları koru.
 4. Yayını GitHub kendi yapar (`publish.yml`, içindeki nöbet işi gönderi saatine kadar bekler). Akşam görevi 18:14'te kontrol eder.
-5. Mac'teki tarayıcıda TikTok Studio oturumu açıksa aynı görselleri aynı saate zamanla; değilse atla ve raporda tek satır söyle.
+5. Mac'teki Chrome'da TikTok Studio oturumu açıksa aynı görselleri aynı saate zamanla; değilse atla ve raporda tek satır söyle.
+   - Önce `schedule.json` içinde `tiktok_zamanlandi: true` olmayan gönderileri bul ve TikTok Studio > Gönderiler listesine bak; listede olanı tekrar yükleme.
+   - Etiketleri tek tek yaz, her birinde açılan listeden birebir aynı etiketi seç; üçü de gerçek etikete dönüşmeden zamanlama.
+   - Tarih, saat (18:00) ve "Herkes" ekranda doğrulanınca "Planla"ya bas; listede göründükten sonra o gönderiye `"tiktok_zamanlandi": true` ekleyip gönder.
 
 ## 8. Rapor
 Önce 2-3 satır: geçen haftanın en iyi ve en kötü gönderisi (erişim, kaydetme, takip) ve bu hafta neyi neden değiştirdiğin. Sonra takvim ve bütün görsellerin iletişim sayfası (SendUserFile). `plans/uretici_takip.json`'daki takipçi sayılarını tarayıcı varsa güncelle.
