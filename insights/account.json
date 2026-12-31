@@ -1,30 +1,30 @@
 {
  "takipci_gecmisi": {
-  "2026-12-31": 26953
+  "2026-12-31": 26951
  },
  "insights_izni": true,
  "erisim_28g": {
-  "toplam": 90507,
+  "toplam": 90783,
   "dagilim": {
-   "FOLLOWER": 5580,
-   "NON_FOLLOWER": 85778
+   "NON_FOLLOWER": 86083,
+   "FOLLOWER": 5593
   }
  },
  "erisim_tur_28g": {
-  "toplam": 90507,
+  "toplam": 90783,
   "dagilim": {
-   "CAROUSEL_CONTAINER": 71582,
-   "REEL": 19764,
    "STORY": 1,
-   "CAROUSEL_ITEM": 662
+   "REEL": 19906,
+   "CAROUSEL_CONTAINER": 71915,
+   "CAROUSEL_ITEM": 665
   }
  },
  "izlenme_28g": {
-  "toplam": 168120,
+  "toplam": 169174,
   "dagilim": {
    "UNKNOWN": 4,
-   "NON_FOLLOWER": 130521,
-   "FOLLOWER": 37595
+   "NON_FOLLOWER": 131285,
+   "FOLLOWER": 37885
   }
  },
  "takip_28g": {
