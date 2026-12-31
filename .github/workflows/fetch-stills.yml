@@ -16,21 +16,33 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: İndir
+      - name: İndir (paralel; en fazla 2400 px genişliğe küçültülür)
         run: |
+          pip install -q pillow
           python3 - <<'PY'
-          import json, os, urllib.request
-          req = json.load(open("assets/stills/request.json"))
-          for name, url in req.items():
+          import io, json, os, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          from PIL import Image
+          UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/126 Safari/537.36"}
+          def al(item):
+              name, url = item
               out = f"assets/stills/{name}.jpg"
               if os.path.exists(out):
-                  continue
-              try:
-                  r = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/126 Safari/537.36"})
-                  open(out, "wb").write(urllib.request.urlopen(r, timeout=60).read())
-                  print("indirildi:", name, os.path.getsize(out))
-              except Exception as e:
-                  print("::warning::indirilemedi", name, e)
+                  return
+              for deneme in range(3):
+                  try:
+                      raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+                      im = Image.open(io.BytesIO(raw)).convert("RGB")
+                      if im.width > 2400:
+                          im = im.resize((2400, round(im.height * 2400 / im.width)), Image.LANCZOS)
+                      im.save(out, quality=90)
+                      print("indirildi:", name, im.size)
+                      return
+                  except Exception as e:
+                      hata = e
+              print("::warning::indirilemedi", name, hata)
+          with ThreadPoolExecutor(8) as ex:
+              list(ex.map(al, json.load(open("assets/stills/request.json")).items()))
           PY
       - name: Kaydet
         run: |
