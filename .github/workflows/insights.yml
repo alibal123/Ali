@@ -25,5 +25,5 @@ jobs:
         run: |
           git config user.name "derecefilm-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add insights/media.json insights/strategy.json insights/RAPOR.md
+          git add insights
           git diff --cached --quiet || (git commit -m "Hesap verileri güncellendi" && git pull --rebase && git push)
