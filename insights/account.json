@@ -4,27 +4,27 @@
  },
  "insights_izni": true,
  "erisim_28g": {
-  "toplam": 90486,
+  "toplam": 90507,
   "dagilim": {
-   "NON_FOLLOWER": 85759,
-   "FOLLOWER": 5578
+   "FOLLOWER": 5580,
+   "NON_FOLLOWER": 85778
   }
  },
  "erisim_tur_28g": {
-  "toplam": 90486,
+  "toplam": 90507,
   "dagilim": {
+   "CAROUSEL_CONTAINER": 71582,
+   "REEL": 19764,
    "STORY": 1,
-   "CAROUSEL_CONTAINER": 71569,
-   "REEL": 19758,
-   "CAROUSEL_ITEM": 661
+   "CAROUSEL_ITEM": 662
   }
  },
  "izlenme_28g": {
-  "toplam": 168063,
+  "toplam": 168120,
   "dagilim": {
    "UNKNOWN": 4,
-   "NON_FOLLOWER": 130478,
-   "FOLLOWER": 37581
+   "NON_FOLLOWER": 130521,
+   "FOLLOWER": 37595
   }
  },
  "takip_28g": {
